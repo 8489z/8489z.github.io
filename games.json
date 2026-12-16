@@ -4054,7 +4054,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/429_rad.jpg"
+      "image": "assets/covers/429_rad.jpg",
+      "installedSizeGB": 6
     },
     {
       "id": "raft",
@@ -4081,7 +4082,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/432_rage-2.jpg"
+      "image": "assets/covers/432_rage-2.jpg",
+      "installedSizeGB": 45
     },
     {
       "id": "ravenfield",
@@ -4099,7 +4101,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/434_raw-footage.jpg"
+      "image": "assets/covers/434_raw-footage.jpg",
+      "installedSizeGB": 9
     },
     {
       "id": "rayman-4-part",
@@ -4117,7 +4120,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/436_ready-to-race.jpg"
+      "image": "assets/covers/436_ready-to-race.jpg",
+      "installedSizeGB": 37
     },
     {
       "id": "recore-definitive-edition",
@@ -4126,7 +4130,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/437_recore-definitive-edition.jpg"
+      "image": "assets/covers/437_recore-definitive-edition.jpg",
+      "installedSizeGB": 18
     },
     {
       "id": "red-alert-3",
@@ -4135,7 +4140,8 @@
       "genre": "استراتيجية",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/438_red-alert-3.jpg"
+      "image": "assets/covers/438_red-alert-3.jpg",
+      "installedSizeGB": 16
     },
     {
       "id": "red-faction-guerrilla",
@@ -4144,7 +4150,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/439_red-faction-guerrilla.jpg"
+      "image": "assets/covers/439_red-faction-guerrilla.jpg",
+      "installedSizeGB": 7.2
     },
     {
       "id": "remember-me",
@@ -4162,7 +4169,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/441_remnant-from-the-ashes.jpg"
+      "image": "assets/covers/441_remnant-from-the-ashes.jpg",
+      "installedSizeGB": 35
     },
     {
       "id": "remothered-tormented-fathers",
@@ -4198,7 +4206,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/445_resident-evil-6.jpg"
+      "image": "assets/covers/445_resident-evil-6.jpg",
+      "installedSizeGB": 18
     },
     {
       "id": "resident-evil-7-biohazard",
@@ -4261,7 +4270,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/452_rime.jpg"
+      "image": "assets/covers/452_rime.jpg",
+      "installedSizeGB": 8
     },
     {
       "id": "rise-of-the-tomb-raider",
@@ -4270,7 +4280,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/453_rise-of-the-tomb-raider.jpg"
+      "image": "assets/covers/453_rise-of-the-tomb-raider.jpg",
+      "installedSizeGB": 35.9
     },
     {
       "id": "risen-2-dark-waters",
@@ -4298,7 +4309,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/455_road-redemption.jpg"
+      "image": "assets/covers/455_road-redemption.jpg",
+      "installedSizeGB": 6
     },
     {
       "id": "rocket-league",
@@ -4316,7 +4328,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/457_ruiner.jpg"
+      "image": "assets/covers/457_ruiner.jpg",
+      "installedSizeGB": 10
     },
     {
       "id": "ryse-son-of-rome",
@@ -4334,7 +4347,8 @@
       "genre": "قتال",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/459_saint-seiya-soldiers-soul.jpg"
+      "image": "assets/covers/459_saint-seiya-soldiers-soul.jpg",
+      "installedSizeGB": 3.83
     },
     {
       "id": "saints-row-iv",
@@ -4343,7 +4357,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/460_saints-row-iv.jpg"
+      "image": "assets/covers/460_saints-row-iv.jpg",
+      "installedSizeGB": 12.7
     },
     {
       "id": "saints-row-gat-out-of-hell",
@@ -4352,7 +4367,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/461_saints-row-gat-out-of-hell.jpg"
+      "image": "assets/covers/461_saints-row-gat-out-of-hell.jpg",
+      "installedSizeGB": 5
     },
     {
       "id": "saints-row-the-third",
@@ -4379,7 +4395,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/464_samurai-warriors-4.jpg"
+      "image": "assets/covers/464_samurai-warriors-4.jpg",
+      "installedSizeGB": 21.4
     },
     {
       "id": "scrap-mechanic",
@@ -4397,7 +4414,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/466_sekiro-shadows-die-twice.jpg"
+      "image": "assets/covers/466_sekiro-shadows-die-twice.jpg",
+      "installedSizeGB": 15
     },
     {
       "id": "serious-sam-2",
@@ -4406,7 +4424,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/467_serious-sam-2.jpg"
+      "image": "assets/covers/467_serious-sam-2.jpg",
+      "installedSizeGB": 3.7
     },
     {
       "id": "serious-sam-3",
@@ -4424,7 +4443,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/469_shadow-of-the-tomb-raider.jpg"
+      "image": "assets/covers/469_shadow-of-the-tomb-raider.jpg",
+      "installedSizeGB": 57.9
     },
     {
       "id": "shadow-warrior-special-edition",
@@ -4442,7 +4462,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/471_shadow-warrior-2.jpg"
+      "image": "assets/covers/471_shadow-warrior-2.jpg",
+      "installedSizeGB": 13.8
     },
     {
       "id": "shadwen",
@@ -4469,7 +4490,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/474_sherlock-holmes-the-devil-s-daughter.jpg"
+      "image": "assets/covers/474_sherlock-holmes-the-devil-s-daughter.jpg",
+      "installedSizeGB": 15
     },
     {
       "id": "ships-2017",
@@ -4487,7 +4509,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/476_silver-chains.jpg"
+      "image": "assets/covers/476_silver-chains.jpg",
+      "installedSizeGB": 13
     },
     {
       "id": "sinner-sacrifice-for-redemption",
@@ -4496,7 +4519,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/477_sinner-sacrifice-for-redemption.jpg"
+      "image": "assets/covers/477_sinner-sacrifice-for-redemption.jpg",
+      "installedSizeGB": 13
     },
     {
       "id": "sleeping-dogs",
@@ -4505,7 +4529,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/478_sleeping-dogs.jpg"
+      "image": "assets/covers/478_sleeping-dogs.jpg",
+      "installedSizeGB": 28
     },
     {
       "id": "slime-rancher",
@@ -4532,7 +4557,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/481_sniper-elite-2.jpg"
+      "image": "assets/covers/481_sniper-elite-2.jpg",
+      "installedSizeGB": 8
     },
     {
       "id": "sniper-elite-3",
@@ -4541,7 +4567,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/482_sniper-elite-3.jpg"
+      "image": "assets/covers/482_sniper-elite-3.jpg",
+      "installedSizeGB": 27
     },
     {
       "id": "sniper-elite-4",
@@ -4550,7 +4577,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/483_sniper-elite-4.jpg"
+      "image": "assets/covers/483_sniper-elite-4.jpg",
+      "installedSizeGB": 67
     },
     {
       "id": "sniper-elite-v2-remastered",
@@ -4559,7 +4587,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/484_sniper-elite-v2-remastered.jpg"
+      "image": "assets/covers/484_sniper-elite-v2-remastered.jpg",
+      "installedSizeGB": 13
     },
     {
       "id": "sniper-elite-nazi-zombie-army-1",
@@ -4613,7 +4642,8 @@
       "genre": "رياضة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/490_snooker-19.jpg"
+      "image": "assets/covers/490_snooker-19.jpg",
+      "installedSizeGB": 4
     },
     {
       "id": "soma",
@@ -4622,7 +4652,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/491_soma.jpg"
+      "image": "assets/covers/491_soma.jpg",
+      "installedSizeGB": 20.7
     },
     {
       "id": "sonic-2012",
@@ -4650,7 +4681,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/494_sonic-forces.jpg"
+      "image": "assets/covers/494_sonic-forces.jpg",
+      "installedSizeGB": 17
     },
     {
       "id": "sonic-generations",
@@ -4758,7 +4790,8 @@
       "genre": "خيال علمي",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/506_starpoint-gemini-warlords.jpg"
+      "image": "assets/covers/506_starpoint-gemini-warlords.jpg",
+      "installedSizeGB": 16
     },
     {
       "id": "state-of-decay-2",
@@ -4767,7 +4800,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/507_state-of-decay-2.jpg"
+      "image": "assets/covers/507_state-of-decay-2.jpg",
+      "installedSizeGB": 26
     },
     {
       "id": "state-of-mind",
@@ -4776,7 +4810,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/508_state-of-mind.jpg"
+      "image": "assets/covers/508_state-of-mind.jpg",
+      "installedSizeGB": 19
     },
     {
       "id": "steins-gate",
@@ -4785,7 +4820,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/509_steins-gate.jpg"
+      "image": "assets/covers/509_steins-gate.jpg",
+      "installedSizeGB": 7
     },
     {
       "id": "strange-brigade",
@@ -4794,7 +4830,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/510_strange-brigade.jpg"
+      "image": "assets/covers/510_strange-brigade.jpg",
+      "installedSizeGB": 37
     },
     {
       "id": "street-fighter-iv",
@@ -4839,7 +4876,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/515_styx-shards-of-darkness.jpg"
+      "image": "assets/covers/515_styx-shards-of-darkness.jpg",
+      "installedSizeGB": 11
     },
     {
       "id": "sunset-overdrive",
@@ -4848,7 +4886,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/516_sunset-overdrive.jpg"
+      "image": "assets/covers/516_sunset-overdrive.jpg",
+      "installedSizeGB": 28
     },
     {
       "id": "super-mario-maker",
@@ -4866,7 +4905,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/518_syberia-3.jpg"
+      "image": "assets/covers/518_syberia-3.jpg",
+      "installedSizeGB": 38
     },
     {
       "id": "tdpa-man-of-medan",
@@ -4875,7 +4915,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/519_tdpa-man-of-medan.jpg"
+      "image": "assets/covers/519_tdpa-man-of-medan.jpg",
+      "installedSizeGB": 63
     },
     {
       "id": "teenage-mutant-ninja-turtles-mutants-in-manhattan",
@@ -4911,7 +4952,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/523_telling-lies.jpg"
+      "image": "assets/covers/523_telling-lies.jpg",
+      "installedSizeGB": 6
     },
     {
       "id": "terrorist-takedown-covert-operations",
@@ -4947,7 +4989,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/527_the-bard-s-tale-iv.jpg"
+      "image": "assets/covers/527_the-bard-s-tale-iv.jpg",
+      "installedSizeGB": 52
     },
     {
       "id": "the-blackout-club",
