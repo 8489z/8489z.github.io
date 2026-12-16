@@ -1039,7 +1039,7 @@
         if (publishing) return;
         publishing = true;
         publishStatus("بينشر على الموقع دلوقتي...");
-        var api = "https://api.github.com/repos/8489mz/mohandes-games/contents/games.json";
+        var api = "https://api.github.com/repos/8489z/8489z.github.io/contents/games.json";
         var headers = { "Authorization": "Bearer " + token, "Accept": "application/vnd.github+json" };
         fetch(api + "?ref=main", { headers: headers, cache: "no-store" })
           .then(function (r) { if (!r.ok) throw new Error("get" + r.status); return r.json(); })
