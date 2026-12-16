@@ -4849,7 +4849,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/528_the-blackout-club.jpg"
+      "image": "assets/covers/528_the-blackout-club.jpg",
+      "installedSizeGB": 16
     },
     {
       "id": "the-bureau-xcom-declassified",
@@ -4876,7 +4877,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/531_the-conjuring-house.jpg"
+      "image": "assets/covers/531_the-conjuring-house.jpg",
+      "installedSizeGB": 5
     },
     {
       "id": "the-cursed-crusade",
@@ -4894,7 +4896,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/533_the-darkness-ii.jpg"
+      "image": "assets/covers/533_the-darkness-ii.jpg",
+      "installedSizeGB": 9.1
     },
     {
       "id": "the-elder-scrolls-v-skyrim-legendary-edition",
@@ -4921,7 +4924,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/536_the-evil-within.jpg"
+      "image": "assets/covers/536_the-evil-within.jpg",
+      "installedSizeGB": 59
     },
     {
       "id": "the-evil-within-2",
@@ -4930,7 +4934,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/537_the-evil-within-2.jpg"
+      "image": "assets/covers/537_the-evil-within-2.jpg",
+      "installedSizeGB": 35
     },
     {
       "id": "the-legend-of-zelda-breath-of-the-wild",
@@ -4939,7 +4944,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/538_the-legend-of-zelda-breath-of-the-wild.jpg"
+      "image": "assets/covers/538_the-legend-of-zelda-breath-of-the-wild.jpg",
+      "installedSizeGB": 17
     },
     {
       "id": "the-light-keeps-us-safe",
@@ -4948,7 +4954,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/539_the-light-keeps-us-safe.jpg"
+      "image": "assets/covers/539_the-light-keeps-us-safe.jpg",
+      "installedSizeGB": 6
     },
     {
       "id": "the-lord-of-the-rings-the-return-of-the-king",
@@ -4975,7 +4982,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/542_the-piano.jpg"
+      "image": "assets/covers/542_the-piano.jpg",
+      "installedSizeGB": 7
     },
     {
       "id": "the-raven-remastered",
@@ -4984,7 +4992,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/543_the-raven-remastered.jpg"
+      "image": "assets/covers/543_the-raven-remastered.jpg",
+      "installedSizeGB": 10
     },
     {
       "id": "the-saboteur",
@@ -4993,7 +5002,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/544_the-saboteur.jpg"
+      "image": "assets/covers/544_the-saboteur.jpg",
+      "installedSizeGB": 8
     },
     {
       "id": "the-sims-4",
@@ -5002,7 +5012,8 @@
       "genre": "محاكاة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/545_the-sims-4.jpg"
+      "image": "assets/covers/545_the-sims-4.jpg",
+      "installedSizeGB": 15
     },
     {
       "id": "the-sinking-city",
@@ -5011,7 +5022,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/546_the-sinking-city.jpg"
+      "image": "assets/covers/546_the-sinking-city.jpg",
+      "installedSizeGB": 18.7
     },
     {
       "id": "the-spectrum-retreat",
@@ -5020,7 +5032,8 @@
       "genre": "ألغاز",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/547_the-spectrum-retreat.jpg"
+      "image": "assets/covers/547_the-spectrum-retreat.jpg",
+      "installedSizeGB": 7
     },
     {
       "id": "the-surge",
@@ -5038,7 +5051,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/549_the-surge-2.jpg"
+      "image": "assets/covers/549_the-surge-2.jpg",
+      "installedSizeGB": 17
     },
     {
       "id": "the-walking-dead-a-new-frontier",
@@ -5047,7 +5061,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/550_the-walking-dead-a-new-frontier.jpg"
+      "image": "assets/covers/550_the-walking-dead-a-new-frontier.jpg",
+      "installedSizeGB": 16
     },
     {
       "id": "the-walking-dead-definitive-series",
@@ -5056,7 +5071,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/551_the-walking-dead-definitive-series.jpg"
+      "image": "assets/covers/551_the-walking-dead-definitive-series.jpg",
+      "installedSizeGB": 47
     },
     {
       "id": "the-walking-dead-episode-5",
@@ -5101,7 +5117,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/556_the-walking-dead-the-final-season.jpg"
+      "image": "assets/covers/556_the-walking-dead-the-final-season.jpg",
+      "installedSizeGB": 15
     },
     {
       "id": "the-witcher-1-enhanced-edition",
@@ -5110,7 +5127,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/557_the-witcher-1-enhanced-edition.jpg"
+      "image": "assets/covers/557_the-witcher-1-enhanced-edition.jpg",
+      "installedSizeGB": 17
     },
     {
       "id": "the-witcher-2-assassins-of-kings-enhanced-edition",
@@ -5119,7 +5137,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/558_the-witcher-2-assassins-of-kings-enhanced-edition.jpg"
+      "image": "assets/covers/558_the-witcher-2-assassins-of-kings-enhanced-edition.jpg",
+      "installedSizeGB": 25
     },
     {
       "id": "the-witcher-3-wild-hunt",
@@ -5128,7 +5147,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/559_the-witcher-3-wild-hunt.jpg"
+      "image": "assets/covers/559_the-witcher-3-wild-hunt.jpg",
+      "installedSizeGB": 63
     },
     {
       "id": "the-wolf-among-us",
@@ -5164,7 +5184,8 @@
       "genre": "محاكاة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/563_thief-simulator.jpg"
+      "image": "assets/covers/563_thief-simulator.jpg",
+      "installedSizeGB": 11.5
     },
     {
       "id": "through-the-woods",
@@ -5173,7 +5194,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/564_through-the-woods.jpg"
+      "image": "assets/covers/564_through-the-woods.jpg",
+      "installedSizeGB": 10
     },
     {
       "id": "thunder-wolves",
@@ -5200,7 +5222,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/567_titanfall-2.jpg"
+      "image": "assets/covers/567_titanfall-2.jpg",
+      "installedSizeGB": 70.3
     },
     {
       "id": "tom-clancy-s-advanced-warfighter",
@@ -5245,7 +5268,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/572_tomb-raider.jpg"
+      "image": "assets/covers/572_tomb-raider.jpg",
+      "installedSizeGB": 24.1
     },
     {
       "id": "tomb-raider-anniversary",
@@ -5272,7 +5296,8 @@
       "genre": "استراتيجية",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/575_total-war-rome-2.jpg"
+      "image": "assets/covers/575_total-war-rome-2.jpg",
+      "installedSizeGB": 62.9
     },
     {
       "id": "tower-of-time",
@@ -5281,7 +5306,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/576_tower-of-time.jpg"
+      "image": "assets/covers/576_tower-of-time.jpg",
+      "installedSizeGB": 12
     },
     {
       "id": "trackmania-turbo",
@@ -5344,7 +5370,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/583_transference.jpg"
+      "image": "assets/covers/583_transference.jpg",
+      "installedSizeGB": 11
     },
     {
       "id": "transformers-devastation",
@@ -5362,7 +5389,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/585_transformers-fall-of-cybertron.jpg"
+      "image": "assets/covers/585_transformers-fall-of-cybertron.jpg",
+      "installedSizeGB": 8
     },
     {
       "id": "transformers-rise-of-the-dark-spark",
@@ -5407,7 +5435,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/590_tt-isle-of-man.jpg"
+      "image": "assets/covers/590_tt-isle-of-man.jpg",
+      "installedSizeGB": 17
     },
     {
       "id": "two-point-hospital",
@@ -5425,7 +5454,8 @@
       "genre": "محاكاة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/592_ultimate-fishing-4.jpg"
+      "image": "assets/covers/592_ultimate-fishing-4.jpg",
+      "installedSizeGB": 16.9
     },
     {
       "id": "unravel",
@@ -5434,7 +5464,8 @@
       "genre": "ألغاز",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/593_unravel.jpg"
+      "image": "assets/covers/593_unravel.jpg",
+      "installedSizeGB": 3.1
     },
     {
       "id": "unravel-two",
@@ -5443,7 +5474,8 @@
       "genre": "ألغاز",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/594_unravel-two.jpg"
+      "image": "assets/covers/594_unravel-two.jpg",
+      "installedSizeGB": 7
     },
     {
       "id": "unreal-tournament-3",
@@ -5461,7 +5493,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/596_v-rally-4.jpg"
+      "image": "assets/covers/596_v-rally-4.jpg",
+      "installedSizeGB": 20
     },
     {
       "id": "vampyr",
@@ -5470,7 +5503,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/597_vampyr.jpg"
+      "image": "assets/covers/597_vampyr.jpg",
+      "installedSizeGB": 15
     },
     {
       "id": "vane",
@@ -5479,7 +5513,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/598_vane.jpg"
+      "image": "assets/covers/598_vane.jpg",
+      "installedSizeGB": 2
     },
     {
       "id": "wanted-weapons-of-fate",
@@ -5497,7 +5532,8 @@
       "genre": "استراتيجية",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/600_warhammer-40000-mechanicus.jpg"
+      "image": "assets/covers/600_warhammer-40000-mechanicus.jpg",
+      "installedSizeGB": 11
     },
     {
       "id": "warriors-orochi-4",
@@ -5506,7 +5542,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/601_warriors-orochi-4.jpg"
+      "image": "assets/covers/601_warriors-orochi-4.jpg",
+      "installedSizeGB": 28
     },
     {
       "id": "watch-dogs",
@@ -5524,7 +5561,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/603_watch-dogs-2.jpg"
+      "image": "assets/covers/603_watch-dogs-2.jpg",
+      "installedSizeGB": 48
     },
     {
       "id": "watch-dogs-legion",
@@ -5542,7 +5580,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/605_we-happy-few.jpg"
+      "image": "assets/covers/605_we-happy-few.jpg",
+      "installedSizeGB": 13
     },
     {
       "id": "wolfenstein-the-new-order",
@@ -5588,7 +5627,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/610_world-war-z.jpg"
+      "image": "assets/covers/610_world-war-z.jpg",
+      "installedSizeGB": 78.7
     },
     {
       "id": "wrc-3",
@@ -5606,7 +5646,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/612_wrc-7.jpg"
+      "image": "assets/covers/612_wrc-7.jpg",
+      "installedSizeGB": 20
     },
     {
       "id": "wrc-8",
@@ -5615,7 +5656,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/613_wrc-8.jpg"
+      "image": "assets/covers/613_wrc-8.jpg",
+      "installedSizeGB": 23
     },
     {
       "id": "wreckfest",
@@ -5624,7 +5666,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/614_wreckfest.jpg"
+      "image": "assets/covers/614_wreckfest.jpg",
+      "installedSizeGB": 32.1
     },
     {
       "id": "wwe-2k15",
@@ -5651,7 +5694,8 @@
       "genre": "رياضة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/617_wwe-2k17.jpg"
+      "image": "assets/covers/617_wwe-2k17.jpg",
+      "installedSizeGB": 50
     },
     {
       "id": "wwe-2k18",
@@ -5660,7 +5704,8 @@
       "genre": "رياضة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/618_wwe-2k18.jpg"
+      "image": "assets/covers/618_wwe-2k18.jpg",
+      "installedSizeGB": 44
     },
     {
       "id": "x-men-origins-wolverine",
@@ -5678,7 +5723,8 @@
       "genre": "استراتيجية",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/620_xcom-2.jpg"
+      "image": "assets/covers/620_xcom-2.jpg",
+      "installedSizeGB": 76
     },
     {
       "id": "xenon-racer",
@@ -5687,7 +5733,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/621_xenon-racer.jpg"
+      "image": "assets/covers/621_xenon-racer.jpg",
+      "installedSizeGB": 4
     },
     {
       "id": "youtubers-life",
@@ -5696,7 +5743,8 @@
       "genre": "محاكاة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/622_youtubers-life.jpg"
+      "image": "assets/covers/622_youtubers-life.jpg",
+      "installedSizeGB": 3
     },
     {
       "id": "zed",
@@ -5705,7 +5753,8 @@
       "genre": "منوعات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/623_zed.jpg"
+      "image": "assets/covers/623_zed.jpg",
+      "installedSizeGB": 18
     },
     {
       "id": "zeno-clash-2",
@@ -5723,7 +5772,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/625_zombi.jpg"
+      "image": "assets/covers/625_zombi.jpg",
+      "installedSizeGB": 21
     }
   ]
 }
