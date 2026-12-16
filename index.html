@@ -177,9 +177,9 @@
         }
       }
 
-      .list-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin: 14px 0 10px; }
-      .list-head h2 { margin: 0; font-size: 1.25rem; font-weight: 900; }
-      .list-head .count { color: var(--ink-soft); font-weight: 700; }
+      .list-head { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; margin: 10px 0 8px; }
+      .list-head h2 { margin: 0; font-size: 1.05rem; font-weight: 900; }
+      .list-head .count { color: var(--ink-soft); font-weight: 700; font-size: 0.85rem; }
       .list-head .spacer { flex: 1; }
       .link-btn { background: none; border: none; color: var(--accent); font-weight: 800; padding: 6px 8px; min-height: 2.25rem; }
 
@@ -465,9 +465,6 @@
         <div class="list-head">
           <h2>قائمة الألعاب</h2>
           <span class="count" id="resultCount"></span>
-          <span class="spacer"></span>
-          <button class="link-btn" id="selectAllBtn" type="button">تحديد الكل</button>
-          <button class="link-btn" id="clearFilterSelBtn" type="button">إلغاء تحديد الظاهر</button>
         </div>
 
         <div class="grid" id="gamesGrid"></div>
@@ -839,10 +836,7 @@
             '<div class="pick-badge">✓</div>' +
             '<div class="cover">' + cover + "</div>" +
             '<div class="body"><h3 dir="auto" title="' + esc(g.name) + '">' + esc(g.name) + "</h3>" +
-            '<div class="meta"><span class="tag">' + esc(g.genre || "") + "</span>" +
-            (g.year ? '<span class="tag">' + esc(g.year) + "</span>" : "") + "</div>" +
-            '<div class="priceline"><span class="size">ISO: ' + fmtSize(g) + '</span>' + (showPrices() ? '<span class="price">' + (g.sizeGB == null ? "—" : fmt(gamePrice(g)) + ' <small>جنيه</small>') + "</span>" : "") + "</div>" +
-            '<div class="install-size" title="بعد التسطيب: ' + esc(fmtInstalled(g)) + '">بعد التسطيب: ' + fmtInstalled(g) + "</div>" +
+            '<div class="install-size">ISO: ' + fmtSize(g) + ' • بعد التسطيب: ' + fmtInstalled(g) + (showPrices() && g.sizeGB != null ? ' • ' + fmt(gamePrice(g)) + ' جنيه' : "") + "</div>" +
             '<button type="button" class="pick-btn" data-pick="' + esc(g.id) + '">' + (sel ? "تم الاختيار ✓ — دوس للإلغاء" : "اختيار اللعبة") + "</button>" +
             "</div></article>";
         }).join("");
@@ -1160,12 +1154,6 @@
       $("searchInput").addEventListener("input", renderStoreFresh);
       $("sortSelect").addEventListener("change", renderStoreFresh);
       $("moreBtn").addEventListener("click", function () { renderLimit += 120; renderStore(); });
-      $("selectAllBtn").addEventListener("click", function () {
-        visibleGames().forEach(function (g) { selected[g.id] = true; }); renderStore();
-      });
-      $("clearFilterSelBtn").addEventListener("click", function () {
-        visibleGames().forEach(function (g) { delete selected[g.id]; }); renderStore();
-      });
       $("clearAllBtn").addEventListener("click", function () { selected = {}; renderStore(); });
       $("openSummaryBtn").addEventListener("click", function () {
         if (totals().count === 0) { toast("اختار لعبة واحدة على الأقل الأول"); return; }
