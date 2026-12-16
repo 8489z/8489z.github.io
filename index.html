@@ -212,7 +212,7 @@
       .priceline .price small { font-size: 0.72rem; font-weight: 700; color: var(--ink-soft); }
       .install-size { font-size: 0.79rem; color: var(--ink-soft); font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
       .method-btns { display: flex; gap: 8px; flex-wrap: wrap; }
-      .method-btns .btn { flex: 1 1 180px; min-height: 2.9rem; }
+      .method-btns .btn { flex: 1 1 180px; min-height: 2.9rem; white-space: nowrap; font-size: 0.95rem; padding-inline: 8px; }
       .pick-btn { width: 100%; border-radius: 10px; border: 1px solid var(--accent); background: transparent; color: var(--accent); font-weight: 800; min-height: 2.6rem; font-size: 0.88rem; padding: 6px 8px; white-space: nowrap; overflow: hidden; text-overflow: clip; text-align: center; }
       .card.selected .pick-btn { background: var(--good); border-color: var(--good); color: #fff; font-size: 0.63rem; padding: 6px 2px; letter-spacing: -0.2px; }
       .empty-msg { text-align: center; color: var(--ink-soft); padding: 40px 10px; font-weight: 700; }
@@ -912,7 +912,7 @@
       function renderSummary() {
         var t = totals();
         $("sumList").innerHTML = selectedGames().map(function (g) {
-          return '<li><span class="nm">' + esc(g.name) + '</span><span class="sz">ISO: ' + fmtSize(g) + '، بعد التسطيب: ' + fmtInstalled(g) + (showPrices() && g.sizeGB != null ? " — " + fmt(gamePrice(g)) + " جنيه" : "") + "</span></li>";
+          return '<li><span class="nm">' + esc(g.name) + '</span><span class="sz">' + fmtSize(g) + (showPrices() && g.sizeGB != null ? " — " + fmt(gamePrice(g)) + " جنيه" : "") + "</span></li>";
         }).join("");
         $("sumCount").textContent = t.count;
         $("sumSize").textContent = fmt(t.size);
