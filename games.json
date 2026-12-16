@@ -403,7 +403,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/043_assassin-s-creed-unity.jpg"
+      "image": "assets/covers/043_assassin-s-creed-unity.jpg",
+      "installedSizeGB": 50
     },
     {
       "id": "assault-spy",
@@ -466,7 +467,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/050_batman-arkham-knight.jpg"
+      "image": "assets/covers/050_batman-arkham-knight.jpg",
+      "installedSizeGB": 67.3
     },
     {
       "id": "batman-arkham-asylum",
@@ -574,7 +576,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/062_battlefield-v.jpg"
+      "image": "assets/covers/062_battlefield-v.jpg",
+      "installedSizeGB": 50
     },
     {
       "id": "battlefield-vietnam",
@@ -880,7 +883,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/096_call-of-duty-wwii.jpg"
+      "image": "assets/covers/096_call-of-duty-wwii.jpg",
+      "installedSizeGB": 62
     },
     {
       "id": "call-of-juarez-bound-in-blood",
@@ -1510,7 +1514,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/166_dirt-4-reloaded.jpg"
+      "image": "assets/covers/166_dirt-4-reloaded.jpg",
+      "installedSizeGB": 36
     },
     {
       "id": "dirt-rally-2-0",
@@ -1591,7 +1596,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/175_doom.jpg"
+      "image": "assets/covers/175_doom.jpg",
+      "installedSizeGB": 69
     },
     {
       "id": "doom-3",
@@ -1960,7 +1966,8 @@
       "genre": "رياضة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/216_fifa-18.jpg"
+      "image": "assets/covers/216_fifa-18.jpg",
+      "installedSizeGB": 48.8
     },
     {
       "id": "fifa-19",
@@ -1969,7 +1976,8 @@
       "genre": "رياضة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/217_fifa-19.jpg"
+      "image": "assets/covers/217_fifa-19.jpg",
+      "installedSizeGB": 47
     },
     {
       "id": "fifa-23",
@@ -2050,7 +2058,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/225_forza-horizon-3.jpg"
+      "image": "assets/covers/225_forza-horizon-3.jpg",
+      "installedSizeGB": 62.5
     },
     {
       "id": "friday-the-13th-the-game",
@@ -2122,7 +2131,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/233_gears-of-war-4.jpg"
+      "image": "assets/covers/233_gears-of-war-4.jpg",
+      "installedSizeGB": 125
     },
     {
       "id": "generation-zero",
@@ -2356,7 +2366,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/259_hitman-2.jpg"
+      "image": "assets/covers/259_hitman-2.jpg",
+      "installedSizeGB": 149
     },
     {
       "id": "hitman-absolution",
@@ -2473,7 +2484,8 @@
       "genre": "قتال",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/272_injustice-2.jpg"
+      "image": "assets/covers/272_injustice-2.jpg",
+      "installedSizeGB": 44.5
     },
     {
       "id": "inside",
@@ -2896,7 +2908,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/319_mass-effect-andromeda.jpg"
+      "image": "assets/covers/319_mass-effect-andromeda.jpg",
+      "installedSizeGB": 53
     },
     {
       "id": "max-payne-3",
@@ -3283,7 +3296,8 @@
       "genre": "رياضة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/362_nba-2k19.jpg"
+      "image": "assets/covers/362_nba-2k19.jpg",
+      "installedSizeGB": 71
     },
     {
       "id": "nba-playgrounds",
@@ -3868,7 +3882,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/427_quantum-break.jpg"
+      "image": "assets/covers/427_quantum-break.jpg",
+      "installedSizeGB": 70
     },
     {
       "id": "race-driver-grid",
@@ -4120,7 +4135,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/626_red-dead-redemption-2.jpg"
+      "image": "assets/covers/626_red-dead-redemption-2.jpg",
+      "installedSizeGB": 119.3
     },
     {
       "id": "road-redemption",
@@ -5507,7 +5523,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/608_wolfenstein-youngblood.jpg"
+      "image": "assets/covers/608_wolfenstein-youngblood.jpg",
+      "installedSizeGB": 40
     },
     {
       "id": "world-ship-simulator",
