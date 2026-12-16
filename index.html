@@ -448,7 +448,7 @@
         <div class="more-wrap" id="moreWrap" style="display:none"><button class="btn" id="moreBtn" type="button">عرض المزيد</button></div>
         <p class="empty-msg" id="emptyMsg" style="display:none">لا توجد ألعاب مطابقة لبحثك — جرّب كلمة تانية أو غيّر التصنيف.</p>
         <footer class="site-footer">
-          <div class="sig">الموقع ده من تصميم وتطوير <span class="accent">المهندس</span></div>
+          <div class="sig">الموقع ده من تصميم وتطوير <span class="accent">المهندس</span> — إحدى مشاريع <a href="https://zsystemai.com/" target="_blank" rel="noopener" style="color:var(--accent); text-decoration:none">Z Systems</a></div>
           <p>عجبك الموقع وعايز واحد زيه لمحلك؟ كلّمني واتساب وأنا أعملهولك.</p>
           <a class="wa-cta" id="designWaBtn" href="#" target="_blank" rel="noopener">كلّمني واتساب</a>
         </footer>
@@ -843,7 +843,7 @@
       }
       function renderShopInfo() {
         $("brandName").textContent = data.shop.name || "محل الألعاب";
-        var waNum = String(data.shop.whatsapp || "").replace(/\D/g, "");
+        var waNum = "201018017523";
         var waBtn = $("designWaBtn");
         if (waNum) { waBtn.href = "https://wa.me/" + waNum + "?text=" + encodeURIComponent("السلام عليكم، شفت موقع الألعاب بتاعك وعايز موقع زيه لمحلي"); waBtn.style.display = "inline-flex"; }
         else { waBtn.style.display = "none"; waBtn.removeAttribute("href"); }
