@@ -193,7 +193,8 @@
         overflow: hidden; display: flex; flex-direction: column; position: relative; min-width: 0;
       }
       .card.selected { border-color: var(--good); }
-      .card .cover { aspect-ratio: 2 / 3; background: var(--surface-2); overflow: hidden; }
+      .card .cover { aspect-ratio: 2 / 3; background: var(--surface-2); overflow: hidden; position: relative; }
+      .genre-ribbon { position: absolute; top: 15px; left: -37px; width: 128px; transform: rotate(-45deg); background: var(--accent); color: #fff; font-size: 0.68rem; font-weight: 800; text-align: center; padding: 2px 0; box-shadow: 0 2px 6px rgba(0,0,0,0.3); pointer-events: none; }
       .card .cover img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
       .cover-ph { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background: var(--accent-soft); color: var(--accent); font-size: 2.1rem; font-weight: 900; letter-spacing: 3px; }
       .more-wrap { text-align: center; margin: 18px 0 6px; }
@@ -835,7 +836,7 @@
             : '<div class="cover-ph" aria-hidden="true">' + esc(initials(g.name)) + "</div>";
           return '<article class="card' + (sel ? " selected" : "") + '">' +
             '<div class="pick-badge">✓</div>' +
-            '<div class="cover">' + cover + "</div>" +
+            '<div class="cover">' + cover + (g.genre ? '<div class="genre-ribbon">' + esc(g.genre) + "</div>" : "") + "</div>" +
             '<div class="body"><h3 dir="auto" title="' + esc(g.name) + '">' + esc(g.name) + "</h3>" +
             '<div class="install-size">ISO: ' + fmtSize(g) + ' • بعد: ' + fmtInstalled(g) + (showPrices() && g.sizeGB != null ? ' • ' + fmt(gamePrice(g)) + ' جنيه' : "") + "</div>" +
             '<button type="button" class="pick-btn" data-pick="' + esc(g.id) + '">' + (sel ? "تم الاختيار ✓ — دوس للإلغاء" : "اختيار اللعبة") + "</button>" +
