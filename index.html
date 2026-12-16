@@ -749,6 +749,7 @@
         if (Math.round(min * 10) === Math.round(max * 10)) return fmt(min) + " جيجا";
         return "≈ " + fmt(Math.round(min)) + "–" + fmt(Math.round(max)) + " جيجا";
       }
+      var GENRE_COLORS = { "رعب": "#7f1d2d", "أكشن": "#b45309", "مغامرات": "#0f766e", "محاكاة": "#1d4ed8", "قتال": "#991b1b", "تصويب": "#374151", "سباقات": "#be185d", "رياضة": "#15803d", "عالم مفتوح": "#0369a1", "استراتيجية": "#6d28d9", "ألغاز": "#a16207", "منوعات": "#475569", "خيال علمي": "#4338ca" };
       function fmtInstalled(g) { var r = installedSize(g); return r ? fmtInstalledRange(r.min, r.max) : "—"; }
       function initials(name) {
         var w = String(name || "").replace(/[^A-Za-z0-9 ]/g, " ").split(/\s+/).filter(Boolean);
@@ -836,7 +837,7 @@
             : '<div class="cover-ph" aria-hidden="true">' + esc(initials(g.name)) + "</div>";
           return '<article class="card' + (sel ? " selected" : "") + '">' +
             '<div class="pick-badge">✓</div>' +
-            '<div class="cover">' + cover + (g.genre ? '<div class="genre-ribbon">' + esc(g.genre) + "</div>" : "") + "</div>" +
+            '<div class="cover">' + cover + (g.genre ? '<div class="genre-ribbon" style="background:' + (GENRE_COLORS[g.genre] || "var(--accent)") + '">' + esc(g.genre) + "</div>" : "") + "</div>" +
             '<div class="body"><h3 dir="auto" title="' + esc(g.name) + '">' + esc(g.name) + "</h3>" +
             '<div class="install-size">ISO: ' + fmtSize(g) + ' • بعد: ' + fmtInstalled(g) + (showPrices() && g.sizeGB != null ? ' • ' + fmt(gamePrice(g)) + ' جنيه' : "") + "</div>" +
             '<button type="button" class="pick-btn" data-pick="' + esc(g.id) + '">' + (sel ? "تم الاختيار ✓ — دوس للإلغاء" : "اختيار اللعبة") + "</button>" +
