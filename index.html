@@ -747,7 +747,7 @@
       function fmtInstalledRange(min, max) {
         if (min == null || max == null) return "—";
         if (Math.round(min * 10) === Math.round(max * 10)) return fmt(min) + " جيجا";
-        return "≈ " + fmt(min) + "–" + fmt(max) + " جيجا";
+        return "≈ " + fmt(Math.round(min)) + "–" + fmt(Math.round(max)) + " جيجا";
       }
       function fmtInstalled(g) { var r = installedSize(g); return r ? fmtInstalledRange(r.min, r.max) : "—"; }
       function initials(name) {
