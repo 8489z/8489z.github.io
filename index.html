@@ -575,7 +575,7 @@
       <div class="wrap order-bar-in">
         <div class="stat"><div class="lbl">الألعاب</div><div class="val" id="barCount">0</div></div>
         <div class="stat"><div class="lbl">حجم الـ ISO</div><div class="val"><span id="barSize">0</span> <small>جيجا</small></div></div>
-        <div class="stat"><div class="lbl">مساحة التسطيب (تقريبي)</div><div class="val" id="barInstalled" style="font-size:0.98rem">—</div></div>
+        <div class="stat"><div class="lbl" id="barInstalledLbl">مساحة التسطيب (تقريبي)</div><div class="val" id="barInstalled" style="font-size:0.98rem">—</div></div>
         <div class="stat" id="barPriceStat"><div class="lbl">السعر</div><div class="val"><span id="barPrice">0</span> <small>جنيه</small></div></div>
         <div class="save-note" id="barSave" style="display:none"></div>
         <div class="actions">
@@ -594,11 +594,11 @@
         <div class="sum-totals">
           <div class="row"><span>الألعاب المحددة</span><span id="sumCount">0</span></div>
           <div class="row"><span>حجم الـ ISO الكلي</span><span><span id="sumSize">0</span> جيجا</span></div>
-          <div class="row"><span>المساحة بعد التسطيب (تقريبي)</span><span id="sumInstalled">—</span></div>
+          <div class="row"><span id="sumInstalledLbl">المساحة بعد التسطيب (تقريبي)</span><span id="sumInstalled">—</span></div>
           <div class="row" id="sumSaveRow" style="display:none"><span>توفير خصم الكمية</span><span class="free" id="sumSave">0 جنيه</span></div>
           <div class="row grand" id="sumPriceRow"><span>السعر</span><span><span id="sumPrice">0</span> جنيه</span></div>
         </div>
-        <div class="field"><label>طريقة الاستلام — اختار اللي يناسبك</label><div class="method-btns"><button class="btn" id="methodSelfBtn" type="button">هسطّبها بنفسي — أستلم الـ ISO</button><button class="btn" id="methodShopBtn" type="button">المحل يسطّبهالي جاهزة</button></div><div class="hint" id="methodHint"></div></div>
+        <div class="field"><label>طريقة الاستلام — اختار اللي يناسبك</label><div class="method-btns"><button class="btn" id="methodSelfBtn" type="button">أستلم الـ ISO وأسطّب بنفسي</button><button class="btn" id="methodShopBtn" type="button">المحل يسطّبهالي جاهزة</button></div><div class="hint" id="methodHint"></div></div>
         <div class="field"><label for="custName">اسمك (اختياري)</label><input id="custName" type="text" placeholder="هيتضاف في رسالة الطلب" /></div>
         <div class="field"><label for="custPhone">رقم تليفونك (اختياري)</label><input id="custPhone" type="tel" placeholder="هيتضاف في رسالة الطلب عشان المحل يكلمك" /></div>
         <div class="sheet-actions">
@@ -838,6 +838,7 @@
         $("barSize").textContent = fmt(t.size);
         $("barPrice").textContent = fmt(t.price);
         $("barInstalled").textContent = fmtInstalledRange(t.instMin, t.instMax);
+        $("barInstalledLbl").textContent = (t.instMin != null && Math.round(t.instMin * 10) === Math.round(t.instMax * 10)) ? "مساحة التسطيب" : "مساحة التسطيب (تقريبي)";
         $("barPriceStat").style.display = showPrices() ? "" : "none";
         var sv = $("barSave");
         if (t.save > 0 && showPrices()) { sv.style.display = "block"; sv.textContent = "وفّرت " + fmt(t.save) + " جنيه بخصم الكمية"; }
@@ -897,7 +898,7 @@
         lines.push("——————————");
         lines.push("الألعاب المحددة: " + t.count);
         lines.push("حجم الـ ISO الكلي: " + fmt(t.size) + " جيجا");
-        lines.push("المساحة المطلوبة بعد التسطيب: " + fmtInstalledRange(t.instMin, t.instMax) + " (تقريبي)");
+        lines.push("المساحة المطلوبة بعد التسطيب: " + fmtInstalledRange(t.instMin, t.instMax) + ((t.instMin != null && Math.round(t.instMin * 10) === Math.round(t.instMax * 10)) ? "" : " (تقريبي)"));
         lines.push("طريقة الاستلام: " + (installMethod === "shop" ? "المحل يسطبهالي جاهزة على الهارد" : "هسطّبها بنفسي — أستلم الـ ISO"));
         if (showPrices()) {
           if (t.save > 0) lines.push("توفير خصم الكمية: " + fmt(t.save) + " جنيه");
@@ -916,6 +917,7 @@
         $("sumCount").textContent = t.count;
         $("sumSize").textContent = fmt(t.size);
         $("sumInstalled").textContent = fmtInstalledRange(t.instMin, t.instMax);
+        $("sumInstalledLbl").textContent = (t.instMin != null && Math.round(t.instMin * 10) === Math.round(t.instMax * 10)) ? "المساحة بعد التسطيب" : "المساحة بعد التسطيب (تقريبي)";
         $("sumPrice").textContent = fmt(t.price);
         $("sumPriceRow").style.display = showPrices() ? "flex" : "none";
         $("sumSaveRow").style.display = (t.save > 0 && showPrices()) ? "flex" : "none";
