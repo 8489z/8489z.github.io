@@ -7,6 +7,11 @@
     <link rel="icon" href="assets/logo.png" />
     <meta name="description" content="قائمة ألعاب محل المهندس — تعاونيات الزهور، شارع البلاي ستيشن. اختار ألعابك وابعت الطلب واتساب، والمحل يسطّبهالك جاهزة أو تستلم الـ ISO وتسطّبها بنفسك." />
     <title>المهندس — قائمة الألعاب</title>
+    <meta property="og:title" content="المهندس — قائمة الألعاب" />
+    <meta property="og:description" content="قائمة ألعاب محل المهندس — اختار ألعابك وابعت الطلب واتساب، والمحل يسطّبهالك جاهزة أو تستلم الـ ISO وتسطّبها بنفسك." />
+    <meta property="og:image" content="https://8489z.github.io/assets/logo.png" />
+    <meta property="og:url" content="https://8489z.github.io/" />
+    <meta property="og:type" content="website" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
@@ -209,6 +214,11 @@
       .pick-btn { width: 100%; border-radius: 10px; border: 1px solid var(--accent); background: transparent; color: var(--accent); font-weight: 800; min-height: 2.6rem; font-size: 0.88rem; padding: 6px 8px; white-space: nowrap; overflow: hidden; text-overflow: clip; text-align: center; }
       .card.selected .pick-btn { background: var(--good); border-color: var(--good); color: #fff; font-size: 0.63rem; padding: 6px 2px; letter-spacing: -0.2px; }
       .empty-msg { text-align: center; color: var(--ink-soft); padding: 40px 10px; font-weight: 700; }
+      .site-footer { margin-top: 36px; padding: 22px 16px; text-align: center; border-top: 1px solid var(--line); color: var(--ink-soft); }
+      .site-footer .sig { font-weight: 900; color: var(--ink); font-size: 1.02rem; }
+      .site-footer .sig .accent { color: var(--accent); }
+      .site-footer p { margin: 6px 0 12px; }
+      .site-footer a.wa-cta { display: inline-flex; align-items: center; gap: 8px; background: var(--good); color: #fff; font-weight: 800; text-decoration: none; border-radius: 999px; padding: 8px 20px; min-height: 2.75rem; }
 
       /* ===== Sticky order bar ===== */
       .order-bar {
@@ -437,6 +447,11 @@
         <div class="grid" id="gamesGrid"></div>
         <div class="more-wrap" id="moreWrap" style="display:none"><button class="btn" id="moreBtn" type="button">عرض المزيد</button></div>
         <p class="empty-msg" id="emptyMsg" style="display:none">لا توجد ألعاب مطابقة لبحثك — جرّب كلمة تانية أو غيّر التصنيف.</p>
+        <footer class="site-footer">
+          <div class="sig">الموقع ده من تصميم وتطوير <span class="accent">المهندس</span></div>
+          <p>عجبك الموقع وعايز واحد زيه لمحلك؟ كلّمني واتساب وأنا أعملهولك.</p>
+          <a class="wa-cta" id="designWaBtn" href="#" target="_blank" rel="noopener">كلّمني واتساب</a>
+        </footer>
       </section>
 
       <!-- ================= DASHBOARD VIEW ================= -->
@@ -828,6 +843,10 @@
       }
       function renderShopInfo() {
         $("brandName").textContent = data.shop.name || "محل الألعاب";
+        var waNum = String(data.shop.whatsapp || "").replace(/\D/g, "");
+        var waBtn = $("designWaBtn");
+        if (waNum) { waBtn.href = "https://wa.me/" + waNum + "?text=" + encodeURIComponent("السلام عليكم، شفت موقع الألعاب بتاعك وعايز موقع زيه لمحلي"); waBtn.style.display = "inline-flex"; }
+        else { waBtn.style.display = "none"; waBtn.removeAttribute("href"); }
         $("brandAddress").textContent = data.shop.address || "";
         document.title = data.shop.name || "موقع الألعاب";
         $("shopNote").textContent = data.shop.note || "";
@@ -843,7 +862,7 @@
         if (/^https?:\/\//i.test(vUrl)) {
           vBtn.href = vUrl; vBtn.style.display = "inline-flex"; vNote.style.display = "none";
         } else {
-          vBtn.style.display = "none"; vBtn.removeAttribute("href"); vNote.style.display = "block";
+          vBtn.style.display = "none"; vBtn.removeAttribute("href"); vNote.style.display = "none";
         }
         $("threshLbl1").textContent = fmt(data.pricing.thresholdGB);
         $("threshLbl2").textContent = fmt(data.pricing.thresholdGB);
