@@ -80,6 +80,8 @@
       .brand { font-size: 1.3rem; font-weight: 900; letter-spacing: 0.2px; display: flex; align-items: center; gap: 12px; }
       .brand-logo { width: 54px; height: 54px; object-fit: cover; border-radius: 10px; background: #fff; flex: none; }
       .brand small { display: block; font-size: 0.78rem; font-weight: 600; color: #b9c0cc; letter-spacing: 0; }
+      .brand small.brand-sig { font-size: 0.72rem; color: #8f97a5; }
+      .brand small.brand-sig a { color: var(--accent); text-decoration: none; font-weight: 800; }
       .tabs { margin-inline-start: auto; display: flex; gap: 8px; }
       .tab-btn {
         border: 1px solid #3a4150; background: transparent; color: var(--bar-ink);
@@ -354,7 +356,7 @@
   <body>
     <header class="topbar">
       <div class="wrap topbar-in">
-        <div class="brand"><img class="brand-logo" src="assets/logo.png" alt="شعار محل المهندس" /><span><span id="brandName">المهندس</span><small id="brandAddress">تعاونيات الزهور، شارع البلاي ستيشن</small></span></div>
+        <div class="brand"><img class="brand-logo" src="assets/logo.png" alt="شعار محل المهندس" /><span><span id="brandName">المهندس</span><small id="brandAddress">تعاونيات الزهور، شارع البلاي ستيشن</small><small class="brand-sig">تصميم وتطوير المهندس — إحدى مشاريع <a href="https://zsystemai.com/" target="_blank" rel="noopener">Z Systems</a></small></span></div>
 
       </div>
     </header>
@@ -465,15 +467,15 @@
         <div class="guide-box">
           <h3>إزاي التعديلات بتوصل للزباين؟</h3>
           <p><b>١ ـ عدّل هنا:</b> ضيف أو عدّل أو احذف الألعاب والإعدادات من النماذج اللي تحت — التعديلات بتتجهز في «نسخة عمل» على جهازك بس.</p>
-          <p><b>٢ ـ نزّل الملف:</b> لما تخلّص، دوس «تنزيل ملف games.json» من آخر اللوحة. صور الأغلفة اللي بترفعها من جهازك بتتحفظ جوه الملف نفسه، فمش محتاج ترفع صور لوحدها.</p>
-          <p><b>٣ ـ ارفع وحدّث:</b> ارفع ملف games.json الجديد مكان القديم (على GitHub Pages أو عند اللي بنى لك الموقع واطلب منه يحدّثه) — وأول ما الملف يتبدّل، التعديلات بتظهر عند كل الزباين.</p>
-          <p>ملحوظة: رقم سرّي اللوحة بيتحفظ مشفّر جوه نفس الملف، فتغييره مش هيتفعّل عند الزباين غير بعد تنزيل الملف ورفعه زي أي تعديل تاني.</p>
+          <p><b>٢ ـ احفظ:</b> أي حفظ في اللوحة بيتنشر على الموقع لوحده على طول، طالما مفتاح النشر محطوط في قسم «نشر التعديلات» تحت. صور الأغلفة اللي بترفعها من جهازك بتتحفظ جوه الملف نفسه، فمش محتاج ترفع صور لوحدها.</p>
+          <p><b>٣ ـ استنى دقيقة:</b> التعديل بيظهر عند كل الزباين خلال دقيقة تقريباً بعد الحفظ.</p>
+          <p>ملحوظة: رقم سرّي اللوحة بيتحفظ مشفّر، وتغييره بيتنشر زي أي تعديل تاني أول ما تحفظ.</p>
         </div>
 
         <div class="steps">
           <div class="step"><div class="num">١</div><h3>عدّل هنا</h3><p>ضيف أو عدّل أو احذف الألعاب وإعدادات المحل من النماذج اللي تحت.</p></div>
-          <div class="step"><div class="num">٢</div><h3>نزّل الملف</h3><p>دوس «تنزيل ملف games.json» أو انسخ بيانات الملف من الزرار اللي جنبه.</p></div>
-          <div class="step"><div class="num">٣</div><h3>ارفعه على GitHub</h3><p>ارفع الملف الجديد مكان القديم في مستودع الموقع على GitHub Pages، والموقع هيتحدث لوحده.</p></div>
+          <div class="step"><div class="num">٢</div><h3>احفظ</h3><p>دوس حفظ، والتعديل بيتنشر على الموقع لوحده.</p></div>
+          <div class="step"><div class="num">٣</div><h3>استنى دقيقة</h3><p>التعديل بيظهر عند الزباين خلال دقيقة تقريباً.</p></div>
         </div>
 
         <div class="dirty-flag" id="dirtyFlag">عندك تعديلات لسه ما اتنشرتش — دوس «انشر دلوقتي على الموقع» تحت، أو نزّل ملف games.json وارفعه على GitHub.</div>
