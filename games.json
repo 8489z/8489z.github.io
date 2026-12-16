@@ -1119,7 +1119,8 @@
       "genre": "استراتيجية",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/117_company-of-heroes-2.jpg"
+      "image": "assets/covers/117_company-of-heroes-2.jpg",
+      "installedSizeGB": 40.3
     },
     {
       "id": "conan-exiles",
@@ -1128,7 +1129,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/118_conan-exiles.jpg"
+      "image": "assets/covers/118_conan-exiles.jpg",
+      "installedSizeGB": 94.3
     },
     {
       "id": "construction-simulator",
@@ -1137,7 +1139,8 @@
       "genre": "محاكاة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/119_construction-simulator.jpg"
+      "image": "assets/covers/119_construction-simulator.jpg",
+      "installedSizeGB": 3.3
     },
     {
       "id": "control",
@@ -1146,7 +1149,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/120_control.jpg"
+      "image": "assets/covers/120_control.jpg",
+      "installedSizeGB": 41.9
     },
     {
       "id": "cossacks-3-path-to-grandeur",
@@ -1155,7 +1159,8 @@
       "genre": "استراتيجية",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/121_cossacks-3-path-to-grandeur.jpg"
+      "image": "assets/covers/121_cossacks-3-path-to-grandeur.jpg",
+      "installedSizeGB": 3
     },
     {
       "id": "counter-strike-global-offensive",
@@ -1173,7 +1178,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/123_crash-bandicoot-n-sane-trilogy.jpg"
+      "image": "assets/covers/123_crash-bandicoot-n-sane-trilogy.jpg",
+      "installedSizeGB": 30
     },
     {
       "id": "cricket-19",
@@ -1182,7 +1188,8 @@
       "genre": "رياضة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/124_cricket-19.jpg"
+      "image": "assets/covers/124_cricket-19.jpg",
+      "installedSizeGB": 25
     },
     {
       "id": "crysis-1",
@@ -1191,7 +1198,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/125_crysis-1.jpg"
+      "image": "assets/covers/125_crysis-1.jpg",
+      "installedSizeGB": 8
     },
     {
       "id": "crysis-2",
@@ -1209,7 +1217,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/127_crysis-3.jpg"
+      "image": "assets/covers/127_crysis-3.jpg",
+      "installedSizeGB": 10.8
     },
     {
       "id": "crysis-warhead",
@@ -1218,7 +1227,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/128_crysis-warhead.jpg"
+      "image": "assets/covers/128_crysis-warhead.jpg",
+      "installedSizeGB": 8
     },
     {
       "id": "cuphead",
@@ -1227,7 +1237,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/129_cuphead.jpg"
+      "image": "assets/covers/129_cuphead.jpg",
+      "installedSizeGB": 6
     },
     {
       "id": "dakar-18",
@@ -1236,7 +1247,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/130_dakar-18.jpg"
+      "image": "assets/covers/130_dakar-18.jpg",
+      "installedSizeGB": 39
     },
     {
       "id": "dangerous-driving",
@@ -1245,7 +1257,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/131_dangerous-driving.jpg"
+      "image": "assets/covers/131_dangerous-driving.jpg",
+      "installedSizeGB": 16
     },
     {
       "id": "dark-souls-3",
@@ -1254,7 +1267,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/132_dark-souls-3.jpg"
+      "image": "assets/covers/132_dark-souls-3.jpg",
+      "installedSizeGB": 25
     },
     {
       "id": "dark-souls-ii",
@@ -1290,7 +1304,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/136_dark-souls-remastered.jpg"
+      "image": "assets/covers/136_dark-souls-remastered.jpg",
+      "installedSizeGB": 7
     },
     {
       "id": "darksiders-2-the-complete-edition",
@@ -1308,7 +1323,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/138_darksiders-3.jpg"
+      "image": "assets/covers/138_darksiders-3.jpg",
+      "installedSizeGB": 23
     },
     {
       "id": "darksiders-warmastered-edition",
@@ -1317,7 +1333,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/139_darksiders-warmastered-edition.jpg"
+      "image": "assets/covers/139_darksiders-warmastered-edition.jpg",
+      "installedSizeGB": 23
     },
     {
       "id": "darq",
@@ -1326,7 +1343,8 @@
       "genre": "ألغاز",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/140_darq.jpg"
+      "image": "assets/covers/140_darq.jpg",
+      "installedSizeGB": 3
     },
     {
       "id": "daymare-1998",
@@ -1335,7 +1353,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/141_daymare-1998.jpg"
+      "image": "assets/covers/141_daymare-1998.jpg",
+      "installedSizeGB": 21
     },
     {
       "id": "dayz-standalone",
@@ -1353,7 +1372,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/143_dead-effect-2.jpg"
+      "image": "assets/covers/143_dead-effect-2.jpg",
+      "installedSizeGB": 15
     },
     {
       "id": "dead-island",
@@ -1398,7 +1418,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/148_dead-rising-4.jpg"
+      "image": "assets/covers/148_dead-rising-4.jpg",
+      "installedSizeGB": 69
     },
     {
       "id": "dead-space",
@@ -1407,7 +1428,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/149_dead-space.jpg"
+      "image": "assets/covers/149_dead-space.jpg",
+      "installedSizeGB": 10
     },
     {
       "id": "dead-space-2",
@@ -1416,7 +1438,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/150_dead-space-2.jpg"
+      "image": "assets/covers/150_dead-space-2.jpg",
+      "installedSizeGB": 10
     },
     {
       "id": "dead-space-3",
@@ -1425,7 +1448,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/151_dead-space-3.jpg"
+      "image": "assets/covers/151_dead-space-3.jpg",
+      "installedSizeGB": 14
     },
     {
       "id": "deadfall-adventures",
@@ -1443,7 +1467,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/153_deadpool.jpg"
+      "image": "assets/covers/153_deadpool.jpg",
+      "installedSizeGB": 6.3
     },
     {
       "id": "death-track-resurrection",
@@ -1479,7 +1504,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/157_deus-ex-mankind-divided.jpg"
+      "image": "assets/covers/157_deus-ex-mankind-divided.jpg",
+      "installedSizeGB": 69
     },
     {
       "id": "deus-ex-human-revolution",
@@ -1488,7 +1514,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/158_deus-ex-human-revolution.jpg"
+      "image": "assets/covers/158_deus-ex-human-revolution.jpg",
+      "installedSizeGB": 35
     },
     {
       "id": "devil-may-cry-4-special-edition",
@@ -1524,7 +1551,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/162_devil-may-cry-hd-collection.jpg"
+      "image": "assets/covers/162_devil-may-cry-hd-collection.jpg",
+      "installedSizeGB": 12
     },
     {
       "id": "devil-s-hunt",
@@ -1533,7 +1561,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/163_devil-s-hunt.jpg"
+      "image": "assets/covers/163_devil-s-hunt.jpg",
+      "installedSizeGB": 24
     },
     {
       "id": "dirt-2-reloaded",
@@ -1551,7 +1580,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/165_dirt-3-complete-edition.jpg"
+      "image": "assets/covers/165_dirt-3-complete-edition.jpg",
+      "installedSizeGB": 8.6
     },
     {
       "id": "dirt-4-reloaded",
@@ -1579,7 +1609,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/168_dishonored-2.jpg"
+      "image": "assets/covers/168_dishonored-2.jpg",
+      "installedSizeGB": 61
     },
     {
       "id": "dishonored-game-of-the-year-edition",
@@ -1588,7 +1619,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/169_dishonored-game-of-the-year-edition.jpg"
+      "image": "assets/covers/169_dishonored-game-of-the-year-edition.jpg",
+      "installedSizeGB": 17
     },
     {
       "id": "dishonored-death-of-the-outsider",
@@ -1597,7 +1629,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/170_dishonored-death-of-the-outsider.jpg"
+      "image": "assets/covers/170_dishonored-death-of-the-outsider.jpg",
+      "installedSizeGB": 33
     },
     {
       "id": "disney-infinity-2-0-gold-edition",
@@ -1606,7 +1639,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/171_disney-infinity-2-0-gold-edition.jpg"
+      "image": "assets/covers/171_disney-infinity-2-0-gold-edition.jpg",
+      "installedSizeGB": 33
     },
     {
       "id": "disney-infinity-3-0-gold-edition",
@@ -1615,7 +1649,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/172_disney-infinity-3-0-gold-edition.jpg"
+      "image": "assets/covers/172_disney-infinity-3-0-gold-edition.jpg",
+      "installedSizeGB": 33
     },
     {
       "id": "divinity-original-sin-2",
@@ -1670,7 +1705,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/178_dragon-age-inquisition.jpg"
+      "image": "assets/covers/178_dragon-age-inquisition.jpg",
+      "installedSizeGB": 41
     },
     {
       "id": "dragon-ball-xenoverse-2",
@@ -1688,7 +1724,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/180_dragon-quest-xi.jpg"
+      "image": "assets/covers/180_dragon-quest-xi.jpg",
+      "installedSizeGB": 31
     },
     {
       "id": "dragon-s-dogma-dark-arisen",
@@ -1715,7 +1752,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/183_draugen.jpg"
+      "image": "assets/covers/183_draugen.jpg",
+      "installedSizeGB": 10
     },
     {
       "id": "driver-san-francisco",
@@ -1733,7 +1771,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/185_duke-nukem-forever.jpg"
+      "image": "assets/covers/185_duke-nukem-forever.jpg",
+      "installedSizeGB": 9
     },
     {
       "id": "dungeon-siege-3",
@@ -1751,7 +1790,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/187_dying-light-enhanced-edition.jpg"
+      "image": "assets/covers/187_dying-light-enhanced-edition.jpg",
+      "installedSizeGB": 40.5
     },
     {
       "id": "dynasty-warriors-9",
@@ -1760,7 +1800,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/188_dynasty-warriors-9.jpg"
+      "image": "assets/covers/188_dynasty-warriors-9.jpg",
+      "installedSizeGB": 44
     },
     {
       "id": "e-t-armies",
@@ -1778,7 +1819,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/190_earthfall.jpg"
+      "image": "assets/covers/190_earthfall.jpg",
+      "installedSizeGB": 9
     },
     {
       "id": "elex",
@@ -1787,7 +1829,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/191_elex.jpg"
+      "image": "assets/covers/191_elex.jpg",
+      "installedSizeGB": 33
     },
     {
       "id": "emergency-2017",
@@ -1796,7 +1839,8 @@
       "genre": "محاكاة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/192_emergency-2017.jpg"
+      "image": "assets/covers/192_emergency-2017.jpg",
+      "installedSizeGB": 18
     },
     {
       "id": "enemy-front",
@@ -1841,7 +1885,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/197_extinction.jpg"
+      "image": "assets/covers/197_extinction.jpg",
+      "installedSizeGB": 2.2
     },
     {
       "id": "f1-2016",
@@ -1850,7 +1895,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/198_f1-2016.jpg"
+      "image": "assets/covers/198_f1-2016.jpg",
+      "installedSizeGB": 30
     },
     {
       "id": "f1-2017",
@@ -1859,7 +1905,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/199_f1-2017.jpg"
+      "image": "assets/covers/199_f1-2017.jpg",
+      "installedSizeGB": 34
     },
     {
       "id": "f1-2018",
@@ -1868,7 +1915,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/200_f1-2018.jpg"
+      "image": "assets/covers/200_f1-2018.jpg",
+      "installedSizeGB": 41
     },
     {
       "id": "fade-to-silence",
@@ -1877,7 +1925,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/201_fade-to-silence.jpg"
+      "image": "assets/covers/201_fade-to-silence.jpg",
+      "installedSizeGB": 11
     },
     {
       "id": "fallout-4",
@@ -1886,7 +1935,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/202_fallout-4.jpg"
+      "image": "assets/covers/202_fallout-4.jpg",
+      "installedSizeGB": 36
     },
     {
       "id": "far-cry-2",
@@ -1904,7 +1954,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/204_far-cry-3.jpg"
+      "image": "assets/covers/204_far-cry-3.jpg",
+      "installedSizeGB": 15
     },
     {
       "id": "far-cry-3-blood-dragon",
@@ -1922,7 +1973,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/206_far-cry-4.jpg"
+      "image": "assets/covers/206_far-cry-4.jpg",
+      "installedSizeGB": 40
     },
     {
       "id": "far-cry-new-dawn",
@@ -1931,7 +1983,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/207_far-cry-new-dawn.jpg"
+      "image": "assets/covers/207_far-cry-new-dawn.jpg",
+      "installedSizeGB": 25.1
     },
     {
       "id": "far-cry-primal",
@@ -1940,7 +1993,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/208_far-cry-primal.jpg"
+      "image": "assets/covers/208_far-cry-primal.jpg",
+      "installedSizeGB": 20
     },
     {
       "id": "fear-3",
@@ -1949,7 +2003,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/209_fear-3.jpg"
+      "image": "assets/covers/209_fear-3.jpg",
+      "installedSizeGB": 5
     },
     {
       "id": "fear-effect-sedna",
@@ -1958,7 +2013,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/210_fear-effect-sedna.jpg"
+      "image": "assets/covers/210_fear-effect-sedna.jpg",
+      "installedSizeGB": 16
     },
     {
       "id": "fernbus-simulator",
@@ -1967,7 +2023,8 @@
       "genre": "محاكاة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/211_fernbus-simulator.jpg"
+      "image": "assets/covers/211_fernbus-simulator.jpg",
+      "installedSizeGB": 19
     },
     {
       "id": "fia-european-truck-racing-championship",
@@ -1976,7 +2033,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/212_fia-european-truck-racing-championship.jpg"
+      "image": "assets/covers/212_fia-european-truck-racing-championship.jpg",
+      "installedSizeGB": 11
     },
     {
       "id": "fifa-15",
