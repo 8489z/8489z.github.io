@@ -25,7 +25,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/001_2dark.jpg"
+      "image": "assets/covers/001_2dark.jpg",
+      "installedSizeGB": 0.5
     },
     {
       "id": "303-squadron-battle-of-britain",
@@ -34,7 +35,8 @@
       "genre": "محاكاة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/002_303-squadron-battle-of-britain.jpg"
+      "image": "assets/covers/002_303-squadron-battle-of-britain.jpg",
+      "installedSizeGB": 7
     },
     {
       "id": "a-plague-tale-innocence",
@@ -43,7 +45,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/003_a-plague-tale-innocence.jpg"
+      "image": "assets/covers/003_a-plague-tale-innocence.jpg",
+      "installedSizeGB": 43
     },
     {
       "id": "a-way-out",
@@ -52,7 +55,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/004_a-way-out.jpg"
+      "image": "assets/covers/004_a-way-out.jpg",
+      "installedSizeGB": 21
     },
     {
       "id": "absolver",
@@ -70,7 +74,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/006_abzu.jpg"
+      "image": "assets/covers/006_abzu.jpg",
+      "installedSizeGB": 5
     },
     {
       "id": "ace-combat-7",
@@ -88,7 +93,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/008_agents-of-mayhem.jpg"
+      "image": "assets/covers/008_agents-of-mayhem.jpg",
+      "installedSizeGB": 54
     },
     {
       "id": "agony",
@@ -97,7 +103,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/009_agony.jpg"
+      "image": "assets/covers/009_agony.jpg",
+      "installedSizeGB": 13
     },
     {
       "id": "alekhines-gun",
@@ -106,7 +113,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/010_alekhines-gun.jpg"
+      "image": "assets/covers/010_alekhines-gun.jpg",
+      "installedSizeGB": 6
     },
     {
       "id": "alice-madness-returns",
@@ -142,7 +150,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/014_aliens-vs-predator.jpg"
+      "image": "assets/covers/014_aliens-vs-predator.jpg",
+      "installedSizeGB": 17
     },
     {
       "id": "alone-in-the-dark-illumination",
@@ -169,7 +178,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/017_anamorphine.jpg"
+      "image": "assets/covers/017_anamorphine.jpg",
+      "installedSizeGB": 10
     },
     {
       "id": "ancestors-the-humankind-odyssey",
@@ -178,7 +188,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/018_ancestors-the-humankind-odyssey.jpg"
+      "image": "assets/covers/018_ancestors-the-humankind-odyssey.jpg",
+      "installedSizeGB": 10
     },
     {
       "id": "antigraviator",
@@ -187,7 +198,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/019_antigraviator.jpg"
+      "image": "assets/covers/019_antigraviator.jpg",
+      "installedSizeGB": 6
     },
     {
       "id": "ao-international-tennis",
@@ -196,7 +208,8 @@
       "genre": "رياضة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/020_ao-international-tennis.jpg"
+      "image": "assets/covers/020_ao-international-tennis.jpg",
+      "installedSizeGB": 13
     },
     {
       "id": "apsulov-end-of-gods",
@@ -205,7 +218,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/021_apsulov-end-of-gods.jpg"
+      "image": "assets/covers/021_apsulov-end-of-gods.jpg",
+      "installedSizeGB": 8
     },
     {
       "id": "aqua-moto-racing-utopia",
@@ -214,7 +228,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/022_aqua-moto-racing-utopia.jpg"
+      "image": "assets/covers/022_aqua-moto-racing-utopia.jpg",
+      "installedSizeGB": 6
     },
     {
       "id": "aragami",
@@ -223,7 +238,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/023_aragami.jpg"
+      "image": "assets/covers/023_aragami.jpg",
+      "installedSizeGB": 8
     },
     {
       "id": "arizona-derby",
@@ -232,7 +248,8 @@
       "genre": "رياضة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/024_arizona-derby.jpg"
+      "image": "assets/covers/024_arizona-derby.jpg",
+      "installedSizeGB": 53
     },
     {
       "id": "ark-survival-evolved",
@@ -241,7 +258,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/025_ark-survival-evolved.jpg"
+      "image": "assets/covers/025_ark-survival-evolved.jpg",
+      "installedSizeGB": 190
     },
     {
       "id": "arma-3-apex",
@@ -250,7 +268,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/026_arma-3-apex.jpg"
+      "image": "assets/covers/026_arma-3-apex.jpg",
+      "installedSizeGB": 26
     },
     {
       "id": "ashes-of-oahu",
@@ -259,7 +278,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/027_ashes-of-oahu.jpg"
+      "image": "assets/covers/027_ashes-of-oahu.jpg",
+      "installedSizeGB": 21
     },
     {
       "id": "assassin-s-creed-brotherhood",
@@ -331,7 +351,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/035_assassin-s-creed-iii-remastered.jpg"
+      "image": "assets/covers/035_assassin-s-creed-iii-remastered.jpg",
+      "installedSizeGB": 44
     },
     {
       "id": "assassin-s-creed-iv-black-flag",
@@ -340,7 +361,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/036_assassin-s-creed-iv-black-flag.jpg"
+      "image": "assets/covers/036_assassin-s-creed-iv-black-flag.jpg",
+      "installedSizeGB": 27
     },
     {
       "id": "assassin-s-creed-liberation",
@@ -358,7 +380,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/038_assassin-s-creed-odyssey.jpg"
+      "image": "assets/covers/038_assassin-s-creed-odyssey.jpg",
+      "installedSizeGB": 63
     },
     {
       "id": "assassin-s-creed-origins",
@@ -367,7 +390,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/039_assassin-s-creed-origins.jpg"
+      "image": "assets/covers/039_assassin-s-creed-origins.jpg",
+      "installedSizeGB": 55
     },
     {
       "id": "assassin-s-creed-revelations",
@@ -413,7 +437,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/044_assault-spy.jpg"
+      "image": "assets/covers/044_assault-spy.jpg",
+      "installedSizeGB": 4
     },
     {
       "id": "attack-on-titan-2",
@@ -431,7 +456,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/046_attack-on-titan-wings-of-freedom.jpg"
+      "image": "assets/covers/046_attack-on-titan-wings-of-freedom.jpg",
+      "installedSizeGB": 18
     },
     {
       "id": "autobahn-police-simulator-2",
@@ -440,7 +466,8 @@
       "genre": "محاكاة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/047_autobahn-police-simulator-2.jpg"
+      "image": "assets/covers/047_autobahn-police-simulator-2.jpg",
+      "installedSizeGB": 13
     },
     {
       "id": "automobilista",
@@ -449,7 +476,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/048_automobilista.jpg"
+      "image": "assets/covers/048_automobilista.jpg",
+      "installedSizeGB": 35
     },
     {
       "id": "batman-arkham-city",
@@ -477,7 +505,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/051_batman-arkham-asylum.jpg"
+      "image": "assets/covers/051_batman-arkham-asylum.jpg",
+      "installedSizeGB": 8
     },
     {
       "id": "batman-arkham-origins",
@@ -495,7 +524,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/053_batman-the-enemy-within.jpg"
+      "image": "assets/covers/053_batman-the-enemy-within.jpg",
+      "installedSizeGB": 33
     },
     {
       "id": "battle-vs-chess",
@@ -513,7 +543,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/055_battlefield-1.jpg"
+      "image": "assets/covers/055_battlefield-1.jpg",
+      "installedSizeGB": 50
     },
     {
       "id": "battlefield-1942",
@@ -549,7 +580,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/059_battlefield-4.jpg"
+      "image": "assets/covers/059_battlefield-4.jpg",
+      "installedSizeGB": 73
     },
     {
       "id": "battlefield-bad-company-2",
@@ -595,7 +627,8 @@
       "genre": "استراتيجية",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/064_battletech.jpg"
+      "image": "assets/covers/064_battletech.jpg",
+      "installedSizeGB": 34.6
     },
     {
       "id": "battlezone-gold-edition",
@@ -604,7 +637,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/065_battlezone-gold-edition.jpg"
+      "image": "assets/covers/065_battlezone-gold-edition.jpg",
+      "installedSizeGB": 4
     },
     {
       "id": "bayonetta",
@@ -613,7 +647,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/066_bayonetta.jpg"
+      "image": "assets/covers/066_bayonetta.jpg",
+      "installedSizeGB": 14
     },
     {
       "id": "bionic-commando",
@@ -649,7 +684,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/070_bioshock-infinite.jpg"
+      "image": "assets/covers/070_bioshock-infinite.jpg",
+      "installedSizeGB": 40
     },
     {
       "id": "black-the-fall",
@@ -658,7 +694,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/071_black-the-fall.jpg"
+      "image": "assets/covers/071_black-the-fall.jpg",
+      "installedSizeGB": 2
     },
     {
       "id": "blades-of-time",
@@ -676,7 +713,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/073_blair-witch.jpg"
+      "image": "assets/covers/073_blair-witch.jpg",
+      "installedSizeGB": 14
     },
     {
       "id": "blue-blaze",
@@ -721,7 +759,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/078_bring-to-light.jpg"
+      "image": "assets/covers/078_bring-to-light.jpg",
+      "installedSizeGB": 6
     },
     {
       "id": "brink",
@@ -766,7 +805,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/083_call-of-cthulhu.jpg"
+      "image": "assets/covers/083_call-of-cthulhu.jpg",
+      "installedSizeGB": 13
     },
     {
       "id": "call-of-duty-1",
@@ -811,7 +851,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/088_call-of-duty-black-ops.jpg"
+      "image": "assets/covers/088_call-of-duty-black-ops.jpg",
+      "installedSizeGB": 12
     },
     {
       "id": "call-of-duty-black-ops-ii",
@@ -820,7 +861,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/089_call-of-duty-black-ops-ii.jpg"
+      "image": "assets/covers/089_call-of-duty-black-ops-ii.jpg",
+      "installedSizeGB": 37
     },
     {
       "id": "call-of-duty-black-ops-iii",
@@ -929,7 +971,8 @@
       "genre": "محاكاة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/101_car-mechanic-simulator-2018.jpg"
+      "image": "assets/covers/101_car-mechanic-simulator-2018.jpg",
+      "installedSizeGB": 10.1
     },
     {
       "id": "castlevania-lords-of-shadow-2",
@@ -974,7 +1017,8 @@
       "genre": "محاكاة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/106_city-patrol-police.jpg"
+      "image": "assets/covers/106_city-patrol-police.jpg",
+      "installedSizeGB": 3
     },
     {
       "id": "cityconomy",
@@ -992,7 +1036,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/108_close-to-the-sun.jpg"
+      "image": "assets/covers/108_close-to-the-sun.jpg",
+      "installedSizeGB": 52
     },
     {
       "id": "code-of-honor-3-desperate-measures",
@@ -1010,7 +1055,8 @@
       "genre": "استراتيجية",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/110_command-conquer-3-dilogy.jpg"
+      "image": "assets/covers/110_command-conquer-3-dilogy.jpg",
+      "installedSizeGB": 23
     },
     {
       "id": "command-conquer-generals-2-mod-v1-5",
