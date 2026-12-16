@@ -894,7 +894,7 @@
         var lines = ["طلب ألعاب — " + (data.shop.name || "محل الألعاب")];
         if (data.shop.address) lines.push("العنوان: " + data.shop.address);
         lines.push("——————————");
-        selectedGames().forEach(function (g) { lines.push("• " + g.name + " — ISO: " + fmtSize(g) + "، بعد التسطيب: " + fmtInstalled(g)); });
+        selectedGames().forEach(function (g) { lines.push("• " + g.name + " — " + fmtSize(g)); });
         lines.push("——————————");
         lines.push("الألعاب المحددة: " + t.count);
         lines.push("حجم الـ ISO الكلي: " + fmt(t.size) + " جيجا");
