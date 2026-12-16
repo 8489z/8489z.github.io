@@ -3125,7 +3125,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/326_metal-gear-rising-revengeance.jpg"
+      "image": "assets/covers/326_metal-gear-rising-revengeance.jpg",
+      "installedSizeGB": 25
     },
     {
       "id": "metal-gear-solid-v-ground-zeroes",
@@ -3134,7 +3135,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/327_metal-gear-solid-v-ground-zeroes.jpg"
+      "image": "assets/covers/327_metal-gear-solid-v-ground-zeroes.jpg",
+      "installedSizeGB": 3
     },
     {
       "id": "metal-gear-solid-v-the-phantom-pain",
@@ -3143,7 +3145,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/328_metal-gear-solid-v-the-phantom-pain.jpg"
+      "image": "assets/covers/328_metal-gear-solid-v-the-phantom-pain.jpg",
+      "installedSizeGB": 22.9
     },
     {
       "id": "metro-2033",
@@ -3179,7 +3182,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/332_metro-redux.jpg"
+      "image": "assets/covers/332_metro-redux.jpg",
+      "installedSizeGB": 17
     },
     {
       "id": "middle-earth-shadow-of-mordor-goty-edition",
@@ -3188,7 +3192,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/333_middle-earth-shadow-of-mordor-goty-edition.jpg"
+      "image": "assets/covers/333_middle-earth-shadow-of-mordor-goty-edition.jpg",
+      "installedSizeGB": 54
     },
     {
       "id": "middle-earth-shadow-of-war",
@@ -3197,7 +3202,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/334_middle-earth-shadow-of-war.jpg"
+      "image": "assets/covers/334_middle-earth-shadow-of-war.jpg",
+      "installedSizeGB": 65
     },
     {
       "id": "mirror-s-edge",
@@ -3206,7 +3212,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/335_mirror-s-edge.jpg"
+      "image": "assets/covers/335_mirror-s-edge.jpg",
+      "installedSizeGB": 7.2
     },
     {
       "id": "mirror-s-edge-catalyst",
@@ -3215,7 +3222,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/336_mirror-s-edge-catalyst.jpg"
+      "image": "assets/covers/336_mirror-s-edge-catalyst.jpg",
+      "installedSizeGB": 24
     },
     {
       "id": "monster-energy-supercross",
@@ -3224,7 +3232,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/337_monster-energy-supercross.jpg"
+      "image": "assets/covers/337_monster-energy-supercross.jpg",
+      "installedSizeGB": 10
     },
     {
       "id": "monster-hunter-world",
@@ -3242,7 +3251,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/339_monster-jam-steel-titans.jpg"
+      "image": "assets/covers/339_monster-jam-steel-titans.jpg",
+      "installedSizeGB": 10
     },
     {
       "id": "mordhau",
@@ -3251,7 +3261,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/340_mordhau.jpg"
+      "image": "assets/covers/340_mordhau.jpg",
+      "installedSizeGB": 19
     },
     {
       "id": "mortal-kombat-x",
@@ -3260,7 +3271,8 @@
       "genre": "قتال",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/341_mortal-kombat-x.jpg"
+      "image": "assets/covers/341_mortal-kombat-x.jpg",
+      "installedSizeGB": 38
     },
     {
       "id": "mortal-kombat-xl",
@@ -3269,7 +3281,8 @@
       "genre": "قتال",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/342_mortal-kombat-xl.jpg"
+      "image": "assets/covers/342_mortal-kombat-xl.jpg",
+      "installedSizeGB": 38
     },
     {
       "id": "moto-racer-4",
@@ -3278,7 +3291,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/343_moto-racer-4.jpg"
+      "image": "assets/covers/343_moto-racer-4.jpg",
+      "installedSizeGB": 13
     },
     {
       "id": "motogp-18",
@@ -3287,7 +3301,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/344_motogp-18.jpg"
+      "image": "assets/covers/344_motogp-18.jpg",
+      "installedSizeGB": 15
     },
     {
       "id": "motogp-19",
@@ -3296,7 +3311,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/345_motogp-19.jpg"
+      "image": "assets/covers/345_motogp-19.jpg",
+      "installedSizeGB": 16
     },
     {
       "id": "motorsport-manager",
@@ -3305,7 +3321,8 @@
       "genre": "محاكاة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/346_motorsport-manager.jpg"
+      "image": "assets/covers/346_motorsport-manager.jpg",
+      "installedSizeGB": 15
     },
     {
       "id": "murdered-soul-suspect",
@@ -3323,7 +3340,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/348_murderous-pursuits.jpg"
+      "image": "assets/covers/348_murderous-pursuits.jpg",
+      "installedSizeGB": 4
     },
     {
       "id": "mx-nitro",
@@ -3332,7 +3350,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/349_mx-nitro.jpg"
+      "image": "assets/covers/349_mx-nitro.jpg",
+      "installedSizeGB": 7
     },
     {
       "id": "mx-vs-atv-all-out",
@@ -3350,7 +3369,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/351_mxgp-2019.jpg"
+      "image": "assets/covers/351_mxgp-2019.jpg",
+      "installedSizeGB": 13
     },
     {
       "id": "mxgp-pro",
@@ -3359,7 +3379,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/352_mxgp-pro.jpg"
+      "image": "assets/covers/352_mxgp-pro.jpg",
+      "installedSizeGB": 13
     },
     {
       "id": "naruto-shippuden-ultimate-ninja-storm-2",
@@ -3368,7 +3389,8 @@
       "genre": "قتال",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/353_naruto-shippuden-ultimate-ninja-storm-2.jpg"
+      "image": "assets/covers/353_naruto-shippuden-ultimate-ninja-storm-2.jpg",
+      "installedSizeGB": 8
     },
     {
       "id": "naruto-shippuden-ultimate-ninja-storm-3",
@@ -3386,7 +3408,8 @@
       "genre": "قتال",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/355_naruto-shippuden-ultimate-ninja-storm-4.jpg"
+      "image": "assets/covers/355_naruto-shippuden-ultimate-ninja-storm-4.jpg",
+      "installedSizeGB": 40
     },
     {
       "id": "naruto-shippuden-ultimate-ninja-storm-revolution",
@@ -3404,7 +3427,8 @@
       "genre": "قتال",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/357_naruto-ultimate-ninja-storm.jpg"
+      "image": "assets/covers/357_naruto-ultimate-ninja-storm.jpg",
+      "installedSizeGB": 8
     },
     {
       "id": "nascar-heat-3",
@@ -3413,7 +3437,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/358_nascar-heat-3.jpg"
+      "image": "assets/covers/358_nascar-heat-3.jpg",
+      "installedSizeGB": 16
     },
     {
       "id": "nascar-heat-4",
@@ -3422,7 +3447,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/359_nascar-heat-4.jpg"
+      "image": "assets/covers/359_nascar-heat-4.jpg",
+      "installedSizeGB": 18
     },
     {
       "id": "nba-2004",
@@ -3459,7 +3485,8 @@
       "genre": "رياضة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/363_nba-playgrounds.jpg"
+      "image": "assets/covers/363_nba-playgrounds.jpg",
+      "installedSizeGB": 11
     },
     {
       "id": "nbak13",
@@ -3486,7 +3513,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/366_need-for-speed-hot-pursuit.jpg"
+      "image": "assets/covers/366_need-for-speed-hot-pursuit.jpg",
+      "installedSizeGB": 8
     },
     {
       "id": "need-for-speed-hot-pursuit-2",
@@ -3504,7 +3532,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/368_need-for-speed-most-wanted.jpg"
+      "image": "assets/covers/368_need-for-speed-most-wanted.jpg",
+      "installedSizeGB": 7
     },
     {
       "id": "need-for-speed-most-wanted-2005",
@@ -3576,7 +3605,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/376_nfspb.jpg"
+      "image": "assets/covers/376_nfspb.jpg",
+      "installedSizeGB": 27
     },
     {
       "id": "nier-automata",
@@ -3585,7 +3615,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/377_nier-automata.jpg"
+      "image": "assets/covers/377_nier-automata.jpg",
+      "installedSizeGB": 40.5
     },
     {
       "id": "ninja-blade",
@@ -3603,7 +3634,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/379_ninja-gaiden-4.jpg"
+      "image": "assets/covers/379_ninja-gaiden-4.jpg",
+      "installedSizeGB": 62.5
     },
     {
       "id": "nioh-complete-edition",
@@ -3612,7 +3644,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/380_nioh-complete-edition.jpg"
+      "image": "assets/covers/380_nioh-complete-edition.jpg",
+      "installedSizeGB": 74
     },
     {
       "id": "no-man-s-sky",
@@ -3657,7 +3690,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/385_one-piece-unlimited-world-red-deluxe.jpg"
+      "image": "assets/covers/385_one-piece-unlimited-world-red-deluxe.jpg",
+      "installedSizeGB": 12
     },
     {
       "id": "operation-flashpoint-dragon-rising",
@@ -3711,7 +3745,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/391_outlast-2.jpg"
+      "image": "assets/covers/391_outlast-2.jpg",
+      "installedSizeGB": 25
     },
     {
       "id": "overkill-s-the-walking-dead",
@@ -3720,7 +3755,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/392_overkill-s-the-walking-dead.jpg"
+      "image": "assets/covers/392_overkill-s-the-walking-dead.jpg",
+      "installedSizeGB": 38
     },
     {
       "id": "overload",
@@ -3729,7 +3765,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/393_overload.jpg"
+      "image": "assets/covers/393_overload.jpg",
+      "installedSizeGB": 8
     },
     {
       "id": "past-cure",
@@ -3738,7 +3775,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/394_past-cure.jpg"
+      "image": "assets/covers/394_past-cure.jpg",
+      "installedSizeGB": 9
     },
     {
       "id": "payday-2-game-of-the-year-edition",
@@ -3765,7 +3803,8 @@
       "genre": "محاكاة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/397_pc-building-simulator.jpg"
+      "image": "assets/covers/397_pc-building-simulator.jpg",
+      "installedSizeGB": 33.3
     },
     {
       "id": "pixark",
@@ -3774,7 +3813,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/398_pixark.jpg"
+      "image": "assets/covers/398_pixark.jpg",
+      "installedSizeGB": 15.7
     },
     {
       "id": "planet-alpha",
@@ -3783,7 +3823,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/399_planet-alpha.jpg"
+      "image": "assets/covers/399_planet-alpha.jpg",
+      "installedSizeGB": 5
     },
     {
       "id": "planet-coaster",
@@ -3792,7 +3833,8 @@
       "genre": "محاكاة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/400_planet-coaster.jpg"
+      "image": "assets/covers/400_planet-coaster.jpg",
+      "installedSizeGB": 9
     },
     {
       "id": "pressure",
@@ -3810,7 +3852,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/402_prey.jpg"
+      "image": "assets/covers/402_prey.jpg",
+      "installedSizeGB": 42
     },
     {
       "id": "prince-of-persia-4",
@@ -3846,7 +3889,8 @@
       "genre": "رياضة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/406_pro-cycling-manager-2019.jpg"
+      "image": "assets/covers/406_pro-cycling-manager-2019.jpg",
+      "installedSizeGB": 13
     },
     {
       "id": "pro-evolution-soccer-2006",
@@ -3927,7 +3971,8 @@
       "genre": "رياضة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/415_pro-evolution-soccer-2017.jpg"
+      "image": "assets/covers/415_pro-evolution-soccer-2017.jpg",
+      "installedSizeGB": 10
     },
     {
       "id": "pro-evolution-soccer-2018",
@@ -3936,7 +3981,8 @@
       "genre": "رياضة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/416_pro-evolution-soccer-2018.jpg"
+      "image": "assets/covers/416_pro-evolution-soccer-2018.jpg",
+      "installedSizeGB": 28
     },
     {
       "id": "pro-evolution-soccer-2019",
@@ -3945,7 +3991,8 @@
       "genre": "رياضة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/417_pro-evolution-soccer-2019.jpg"
+      "image": "assets/covers/417_pro-evolution-soccer-2019.jpg",
+      "installedSizeGB": 31
     },
     {
       "id": "project-cars",
@@ -3954,7 +4001,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/418_project-cars.jpg"
+      "image": "assets/covers/418_project-cars.jpg",
+      "installedSizeGB": 22
     },
     {
       "id": "project-cars-2",
@@ -3963,7 +4011,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/419_project-cars-2.jpg"
+      "image": "assets/covers/419_project-cars-2.jpg",
+      "installedSizeGB": 50
     },
     {
       "id": "project-igi",
@@ -3981,7 +4030,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/421_prototype-1.jpg"
+      "image": "assets/covers/421_prototype-1.jpg",
+      "installedSizeGB": 8
     },
     {
       "id": "prototype-2",
