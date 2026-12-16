@@ -2052,7 +2052,8 @@
       "genre": "رياضة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/214_fifa-16.jpg"
+      "image": "assets/covers/214_fifa-16.jpg",
+      "installedSizeGB": 19.8
     },
     {
       "id": "fifa-17",
@@ -2061,7 +2062,8 @@
       "genre": "رياضة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/215_fifa-17.jpg"
+      "image": "assets/covers/215_fifa-17.jpg",
+      "installedSizeGB": 42
     },
     {
       "id": "fifa-18",
@@ -2090,7 +2092,8 @@
       "genre": "رياضة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/218_fifa-23.jpg"
+      "image": "assets/covers/218_fifa-23.jpg",
+      "installedSizeGB": 65
     },
     {
       "id": "fifa-27",
@@ -2126,7 +2129,8 @@
       "genre": "محاكاة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/221_fishing-sim-world.jpg"
+      "image": "assets/covers/221_fishing-sim-world.jpg",
+      "installedSizeGB": 15
     },
     {
       "id": "flight-simulator-x",
@@ -2144,7 +2148,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/223_forgotten-anne.jpg"
+      "image": "assets/covers/223_forgotten-anne.jpg",
+      "installedSizeGB": 7
     },
     {
       "id": "formata",
@@ -2153,7 +2158,8 @@
       "genre": "استراتيجية",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/224_formata.jpg"
+      "image": "assets/covers/224_formata.jpg",
+      "installedSizeGB": 11
     },
     {
       "id": "forza-horizon-3",
@@ -2254,7 +2260,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/235_get-even.jpg"
+      "image": "assets/covers/235_get-even.jpg",
+      "installedSizeGB": 30
     },
     {
       "id": "god-eater-2-rage-burst",
@@ -2263,7 +2270,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/236_god-eater-2-rage-burst.jpg"
+      "image": "assets/covers/236_god-eater-2-rage-burst.jpg",
+      "installedSizeGB": 15
     },
     {
       "id": "god-eater-3",
@@ -2272,7 +2280,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/237_god-eater-3.jpg"
+      "image": "assets/covers/237_god-eater-3.jpg",
+      "installedSizeGB": 30
     },
     {
       "id": "god-mode",
@@ -2290,7 +2299,8 @@
       "genre": "محاكاة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/239_gold-rush-the-game.jpg"
+      "image": "assets/covers/239_gold-rush-the-game.jpg",
+      "installedSizeGB": 14.4
     },
     {
       "id": "gomo",
@@ -2335,7 +2345,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/244_grand-theft-auto-iv-complete-edition.jpg"
+      "image": "assets/covers/244_grand-theft-auto-iv-complete-edition.jpg",
+      "installedSizeGB": 30.1
     },
     {
       "id": "grand-theft-auto-london-1969-1961",
@@ -2371,7 +2382,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/248_gravel.jpg"
+      "image": "assets/covers/248_gravel.jpg",
+      "installedSizeGB": 13
     },
     {
       "id": "gray-dawn",
@@ -2380,7 +2392,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/249_gray-dawn.jpg"
+      "image": "assets/covers/249_gray-dawn.jpg",
+      "installedSizeGB": 6
     },
     {
       "id": "grid-autosport-complete",
@@ -2389,7 +2402,8 @@
       "genre": "سباقات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/250_grid-autosport-complete.jpg"
+      "image": "assets/covers/250_grid-autosport-complete.jpg",
+      "installedSizeGB": 16
     },
     {
       "id": "guilty-gear-xrd-sign",
@@ -2407,7 +2421,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/252_hades-ii.jpg"
+      "image": "assets/covers/252_hades-ii.jpg",
+      "installedSizeGB": 14.7
     },
     {
       "id": "harry-potter-and-the-deathly-hallows-part-1",
@@ -2452,7 +2467,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/257_hellblade-senua-s-sacrifice.jpg"
+      "image": "assets/covers/257_hellblade-senua-s-sacrifice.jpg",
+      "installedSizeGB": 18.8
     },
     {
       "id": "hitman",
@@ -2461,7 +2477,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/258_hitman.jpg"
+      "image": "assets/covers/258_hitman.jpg",
+      "installedSizeGB": 66
     },
     {
       "id": "hitman-2",
@@ -2489,7 +2506,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/261_homefront-the-revolution.jpg"
+      "image": "assets/covers/261_homefront-the-revolution.jpg",
+      "installedSizeGB": 106
     },
     {
       "id": "homefront-ultimate-edition",
@@ -2525,7 +2543,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/265_hunt-down-the-freeman.jpg"
+      "image": "assets/covers/265_hunt-down-the-freeman.jpg",
+      "installedSizeGB": 48
     },
     {
       "id": "hunted-the-demon-s-forge",
@@ -2543,7 +2562,8 @@
       "genre": "محاكاة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/267_hunting-simulator.jpg"
+      "image": "assets/covers/267_hunting-simulator.jpg",
+      "installedSizeGB": 13
     },
     {
       "id": "i-am-alive",
@@ -2570,7 +2590,8 @@
       "genre": "تصويب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/270_immortal-unchained.jpg"
+      "image": "assets/covers/270_immortal-unchained.jpg",
+      "installedSizeGB": 27
     },
     {
       "id": "injustice-gods-among-us-ultimate-edition",
@@ -2598,7 +2619,8 @@
       "genre": "ألغاز",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/273_inside.jpg"
+      "image": "assets/covers/273_inside.jpg",
+      "installedSizeGB": 2.2
     },
     {
       "id": "insomnia-the-ark",
@@ -2607,7 +2629,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/274_insomnia-the-ark.jpg"
+      "image": "assets/covers/274_insomnia-the-ark.jpg",
+      "installedSizeGB": 11
     },
     {
       "id": "inversion",
@@ -2670,7 +2693,8 @@
       "genre": "محاكاة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/281_jurassic-world-evolution.jpg"
+      "image": "assets/covers/281_jurassic-world-evolution.jpg",
+      "installedSizeGB": 5
     },
     {
       "id": "just-cause-2",
@@ -2688,7 +2712,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/283_just-cause-3.jpg"
+      "image": "assets/covers/283_just-cause-3.jpg",
+      "installedSizeGB": 61.1
     },
     {
       "id": "just-cause-4",
@@ -2697,7 +2722,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/284_just-cause-4.jpg"
+      "image": "assets/covers/284_just-cause-4.jpg",
+      "installedSizeGB": 54
     },
     {
       "id": "kholat",
@@ -2715,7 +2741,8 @@
       "genre": "قتال",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/286_killer-instinct.jpg"
+      "image": "assets/covers/286_killer-instinct.jpg",
+      "installedSizeGB": 44
     },
     {
       "id": "killing-floor-2",
@@ -2742,7 +2769,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/289_kursk.jpg"
+      "image": "assets/covers/289_kursk.jpg",
+      "installedSizeGB": 15
     },
     {
       "id": "l-a-noire",
@@ -2751,7 +2779,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/290_l-a-noire.jpg"
+      "image": "assets/covers/290_l-a-noire.jpg",
+      "installedSizeGB": 13.5
     },
     {
       "id": "lantern",
@@ -2760,7 +2789,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/291_lantern.jpg"
+      "image": "assets/covers/291_lantern.jpg",
+      "installedSizeGB": 1
     },
     {
       "id": "layers-of-fear",
@@ -2769,7 +2799,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/292_layers-of-fear.jpg"
+      "image": "assets/covers/292_layers-of-fear.jpg",
+      "installedSizeGB": 4
     },
     {
       "id": "layers-of-fear-inheritance",
@@ -2778,7 +2809,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/293_layers-of-fear-inheritance.jpg"
+      "image": "assets/covers/293_layers-of-fear-inheritance.jpg",
+      "installedSizeGB": 4
     },
     {
       "id": "layers-of-fear-2",
@@ -2787,7 +2819,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/294_layers-of-fear-2.jpg"
+      "image": "assets/covers/294_layers-of-fear-2.jpg",
+      "installedSizeGB": 14
     },
     {
       "id": "league-of-legends",
@@ -2814,7 +2847,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/297_lego-city-undercover.jpg"
+      "image": "assets/covers/297_lego-city-undercover.jpg",
+      "installedSizeGB": 25
     },
     {
       "id": "lego-marvel-super-heroes-2",
@@ -2823,7 +2857,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/298_lego-marvel-super-heroes-2.jpg"
+      "image": "assets/covers/298_lego-marvel-super-heroes-2.jpg",
+      "installedSizeGB": 35
     },
     {
       "id": "lego-worlds",
@@ -2832,7 +2867,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/299_lego-worlds.jpg"
+      "image": "assets/covers/299_lego-worlds.jpg",
+      "installedSizeGB": 4
     },
     {
       "id": "leo-s-fortune-hd-edition",
@@ -2859,7 +2895,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/302_life-is-strange-before-the-storm.jpg"
+      "image": "assets/covers/302_life-is-strange-before-the-storm.jpg",
+      "installedSizeGB": 22
     },
     {
       "id": "limbo",
@@ -2877,7 +2914,8 @@
       "genre": "رعب",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/304_little-nightmares.jpg"
+      "image": "assets/covers/304_little-nightmares.jpg",
+      "installedSizeGB": 9
     },
     {
       "id": "lords-of-the-fallen",
@@ -2886,7 +2924,8 @@
       "genre": "أكشن",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/305_lords-of-the-fallen.jpg"
+      "image": "assets/covers/305_lords-of-the-fallen.jpg",
+      "installedSizeGB": 18
     },
     {
       "id": "lost-planet-2",
@@ -2922,7 +2961,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/309_mad-max.jpg"
+      "image": "assets/covers/309_mad-max.jpg",
+      "installedSizeGB": 33
     },
     {
       "id": "madden-nfl-19",
@@ -2931,7 +2971,8 @@
       "genre": "رياضة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/310_madden-nfl-19.jpg"
+      "image": "assets/covers/310_madden-nfl-19.jpg",
+      "installedSizeGB": 43
     },
     {
       "id": "madden-nfl-20",
@@ -2940,7 +2981,8 @@
       "genre": "رياضة",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/311_madden-nfl-20.jpg"
+      "image": "assets/covers/311_madden-nfl-20.jpg",
+      "installedSizeGB": 38
     },
     {
       "id": "mafia",
@@ -2949,7 +2991,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/312_mafia.jpg"
+      "image": "assets/covers/312_mafia.jpg",
+      "installedSizeGB": 35.6
     },
     {
       "id": "mafia-2",
@@ -2958,7 +3001,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/313_mafia-2.jpg"
+      "image": "assets/covers/313_mafia-2.jpg",
+      "installedSizeGB": 44
     },
     {
       "id": "mafia-i",
@@ -2967,7 +3011,8 @@
       "genre": "عالم مفتوح",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/314_mafia-i.jpg"
+      "image": "assets/covers/314_mafia-i.jpg",
+      "installedSizeGB": 35.6
     },
     {
       "id": "marvel-vs-capcom-infinite",
@@ -2976,7 +3021,8 @@
       "genre": "قتال",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/315_marvel-vs-capcom-infinite.jpg"
+      "image": "assets/covers/315_marvel-vs-capcom-infinite.jpg",
+      "installedSizeGB": 59
     },
     {
       "id": "mass-effect-1",
@@ -2985,7 +3031,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/316_mass-effect-1.jpg"
+      "image": "assets/covers/316_mass-effect-1.jpg",
+      "installedSizeGB": 14
     },
     {
       "id": "mass-effect-2",
@@ -2994,7 +3041,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/317_mass-effect-2.jpg"
+      "image": "assets/covers/317_mass-effect-2.jpg",
+      "installedSizeGB": 28
     },
     {
       "id": "mass-effect-3",
@@ -3003,7 +3051,8 @@
       "genre": "مغامرات",
       "type": "كراك",
       "year": null,
-      "image": "assets/covers/318_mass-effect-3.jpg"
+      "image": "assets/covers/318_mass-effect-3.jpg",
+      "installedSizeGB": 25
     },
     {
       "id": "mass-effect-andromeda",
