@@ -333,7 +333,10 @@
         .search-row { flex-wrap: nowrap; }
         .search-box { flex: 1 1 auto; min-width: 0; }
         .search-box input { min-width: 0; }
-        select.sort-sel { flex: 0 1 46%; min-width: 0; max-width: 46%; padding: 6px 6px; font-size: 0.92rem; }
+        select.sort-sel { flex: 0 1 46%; min-width: 0; max-width: 46%; padding: 6px 8px 6px 26px; font-size: 0.92rem; }
+        .topbar-in { flex-wrap: wrap; row-gap: 2px; }
+        .brand-sig { width: 100%; margin-inline-start: 0; text-align: start; font-size: 0.74rem; }
+        .info-acc-head { font-size: 0.92rem; padding: 7px 12px; }
         .chips { gap: 6px; margin-top: 12px; flex-wrap: wrap; overflow: visible; }
         .chip { font-size: 0.85rem; padding: 5px 9px; min-height: 2.35rem; flex: 1 1 auto; min-width: max-content; white-space: nowrap; overflow: visible; text-overflow: clip; }
         .steps { grid-template-columns: 1fr; }
@@ -384,7 +387,7 @@
         <div class="info-acc" id="infoAcc">
           <button class="info-acc-head" id="infoAccHead" type="button" aria-expanded="false" aria-controls="infoAccBody">
             <span class="ic" aria-hidden="true">i</span>
-            <span id="infoAccTitle">معلومات مهمة — إزاي تطلب، الأسعار، وطريقة التسطيب</span>
+            <span id="infoAccTitle">معلومات مهمة — إزاي تطلب، الأسعار، والتسطيب</span>
             <span class="chev" aria-hidden="true">▾</span>
           </button>
           <div class="info-acc-body" id="infoAccBody">
@@ -876,7 +879,7 @@
         $("rateUnderLbl").textContent = fmt(data.pricing.rateUnder);
         $("rateOverLbl").textContent = fmt(data.pricing.rateOver);
         $("priceTopic").style.display = showPrices() ? "" : "none";
-        $("infoAccTitle").textContent = showPrices() ? "معلومات مهمة — إزاي تطلب، الأسعار، وطريقة التسطيب" : "معلومات مهمة — إزاي تطلب وطريقة التسطيب";
+        $("infoAccTitle").textContent = showPrices() ? "معلومات مهمة — إزاي تطلب، الأسعار، والتسطيب" : "معلومات مهمة — إزاي تطلب والتسطيب";
         $("installSection").style.display = ((data.shop.installText || "").trim() || vUrl) ? "" : "none";
         var sortSel = $("sortSelect");
         if (!showPrices()) {
