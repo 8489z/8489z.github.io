@@ -348,7 +348,8 @@
         .order-bar { padding: 7px 0 calc(7px + env(safe-area-inset-bottom)); }
         .order-bar-in { flex-wrap: nowrap; gap: 8px; }
         .stat { min-width: 0; }
-        .stat .lbl { font-size: 0.62rem; white-space: nowrap; }
+        .stat .lbl { font-size: 0.6rem; white-space: nowrap; }
+        .order-bar-in { gap: 6px; }
         .stat .val { font-size: 0.95rem; white-space: nowrap; }
         #barInstalled { font-size: 0.85rem !important; }
         .order-bar .actions { flex-wrap: nowrap; gap: 6px; }
@@ -596,7 +597,7 @@
       <div class="wrap order-bar-in">
         <div class="stat"><div class="lbl">الألعاب</div><div class="val" id="barCount">0</div></div>
         <div class="stat"><div class="lbl">حجم الـ ISO</div><div class="val"><span id="barSize">0</span> <small>جيجا</small></div></div>
-        <div class="stat"><div class="lbl" id="barInstalledLbl">مساحة التسطيب (تقريبي)</div><div class="val" id="barInstalled" style="font-size:0.98rem">—</div></div>
+        <div class="stat"><div class="lbl" id="barInstalledLbl">بعد التسطيب</div><div class="val" id="barInstalled" style="font-size:0.98rem">—</div></div>
         <div class="stat" id="barPriceStat"><div class="lbl">السعر</div><div class="val"><span id="barPrice">0</span> <small>جنيه</small></div></div>
         <div class="save-note" id="barSave" style="display:none"></div>
         <div class="actions">
@@ -859,7 +860,7 @@
         $("barSize").textContent = fmt(t.size);
         $("barPrice").textContent = fmt(t.price);
         $("barInstalled").textContent = fmtInstalledRange(t.instMin, t.instMax);
-        $("barInstalledLbl").textContent = (t.instMin != null && Math.round(t.instMin * 10) === Math.round(t.instMax * 10)) ? "مساحة التسطيب" : "مساحة التسطيب (تقريبي)";
+        $("barInstalledLbl").textContent = (t.instMin != null && Math.round(t.instMin * 10) === Math.round(t.instMax * 10)) ? "بعد التسطيب" : "بعد التسطيب ≈";
         $("barPriceStat").style.display = showPrices() ? "" : "none";
         var sv = $("barSave");
         if (t.save > 0 && showPrices()) { sv.style.display = "block"; sv.textContent = "وفّرت " + fmt(t.save) + " جنيه بخصم الكمية"; }
