@@ -837,7 +837,7 @@
             '<div class="pick-badge">✓</div>' +
             '<div class="cover">' + cover + "</div>" +
             '<div class="body"><h3 dir="auto" title="' + esc(g.name) + '">' + esc(g.name) + "</h3>" +
-            '<div class="install-size">ISO: ' + fmtSize(g) + ' • بعد التسطيب: ' + fmtInstalled(g) + (showPrices() && g.sizeGB != null ? ' • ' + fmt(gamePrice(g)) + ' جنيه' : "") + "</div>" +
+            '<div class="install-size">ISO: ' + fmtSize(g) + ' • بعد: ' + fmtInstalled(g) + (showPrices() && g.sizeGB != null ? ' • ' + fmt(gamePrice(g)) + ' جنيه' : "") + "</div>" +
             '<button type="button" class="pick-btn" data-pick="' + esc(g.id) + '">' + (sel ? "تم الاختيار ✓ — دوس للإلغاء" : "اختيار اللعبة") + "</button>" +
             "</div></article>";
         }).join("");
