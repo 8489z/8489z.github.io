@@ -368,7 +368,7 @@
         <div class="info-acc" id="infoAcc">
           <button class="info-acc-head" id="infoAccHead" type="button" aria-expanded="false" aria-controls="infoAccBody">
             <span class="ic" aria-hidden="true">i</span>
-            <span>معلومات مهمة — إزاي تطلب، الأسعار، وطريقة التسطيب</span>
+            <span id="infoAccTitle">معلومات مهمة — إزاي تطلب، الأسعار، وطريقة التسطيب</span>
             <span class="chev" aria-hidden="true">▾</span>
           </button>
           <div class="info-acc-body" id="infoAccBody">
@@ -461,7 +461,7 @@
           <div class="step"><div class="num">٣</div><h3>ارفعه على GitHub</h3><p>ارفع الملف الجديد مكان القديم في مستودع الموقع على GitHub Pages، والموقع هيتحدث لوحده.</p></div>
         </div>
 
-        <div class="dirty-flag" id="dirtyFlag">عندك تعديلات لسه ما اتنزلتش — نزّل ملف games.json وارفعه على GitHub عشان تظهر للزباين.</div>
+        <div class="dirty-flag" id="dirtyFlag">عندك تعديلات لسه ما اتنشرتش — دوس «انشر دلوقتي على الموقع» تحت، أو نزّل ملف games.json وارفعه على GitHub.</div>
 
         <div class="panel">
           <h3>إعدادات المحل والتسعير</h3>
@@ -529,7 +529,18 @@
 
         <div class="panel">
           <h3>نشر التعديلات</h3>
-          <p style="color:var(--ink-soft); margin-top:0">بعد ما تخلص تعديل، نزّل ملف الألعاب المحدّث وارفعه على GitHub Pages مكان الملف القديم (في مجلد assets جنب الصور، أو جنب ملف index.html — الصفحة بتدور عليه في المكانين).</p>
+          <p style="color:var(--ink-soft); margin-top:0">حط مفتاح النشر مرة واحدة على الجهاز ده، وبعدها أي حفظ في اللوحة هيتنشر على الموقع لوحده على طول. المفتاح بيتحفظ على جهازك بس، ومش بيروح للزباين ولا بيتحط في ملف الألعاب.</p>
+          <div class="field">
+            <label for="ghToken">مفتاح النشر (GitHub token)</label>
+            <input id="ghToken" type="password" placeholder="الصق المفتاح هنا مرة واحدة" autocomplete="off" />
+          </div>
+          <div class="export-actions" style="margin:10px 0">
+            <button class="btn primary" id="saveTokenBtn" type="button">حفظ المفتاح على الجهاز</button>
+            <button class="btn primary" id="publishNowBtn" type="button">انشر دلوقتي على الموقع</button>
+            <button class="btn danger" id="clearTokenBtn" type="button">امسح المفتاح من الجهاز</button>
+          </div>
+          <p class="hint" id="publishStatus"></p>
+          <p style="color:var(--ink-soft)">أو بالطريقة اليدوية: نزّل ملف الألعاب المحدّث وارفعه على GitHub Pages مكان الملف القديم.</p>
           <div class="export-actions">
             <button class="btn primary" id="downloadJsonBtn" type="button">تنزيل ملف games.json</button>
             <button class="btn" id="copyJsonBtn" type="button">نسخ بيانات الملف</button>
@@ -839,10 +850,19 @@
         $("rateUnderLbl").textContent = fmt(data.pricing.rateUnder);
         $("rateOverLbl").textContent = fmt(data.pricing.rateOver);
         $("priceTopic").style.display = showPrices() ? "" : "none";
+        $("infoAccTitle").textContent = showPrices() ? "معلومات مهمة — إزاي تطلب، الأسعار، وطريقة التسطيب" : "معلومات مهمة — إزاي تطلب وطريقة التسطيب";
         $("installSection").style.display = ((data.shop.installText || "").trim() || vUrl) ? "" : "none";
         var sortSel = $("sortSelect");
-        Array.prototype.forEach.call(sortSel.options, function (o) { if (o.value.indexOf("price-") === 0) o.hidden = !showPrices(); });
-        if (!showPrices() && sortSel.value.indexOf("price-") === 0) sortSel.value = "name";
+        if (!showPrices()) {
+          if (sortSel.value.indexOf("price-") === 0) sortSel.value = "name";
+          Array.prototype.slice.call(sortSel.options).forEach(function (o) { if (o.value.indexOf("price-") === 0) sortSel.removeChild(o); });
+        } else if (!sortSel.querySelector('option[value="price-asc"]')) {
+          var sizeOpt = sortSel.querySelector('option[value="size-asc"]');
+          [["price-asc", "السعر: الأقل أولاً"], ["price-desc", "السعر: الأعلى أولاً"]].forEach(function (p) {
+            var o = document.createElement("option"); o.value = p[0]; o.textContent = p[1];
+            sortSel.insertBefore(o, sizeOpt);
+          });
+        }
       }
 
       /* ---------- order summary ---------- */
@@ -919,6 +939,7 @@
         $("setRateOver").value = data.pricing.rateOver;
         $("setThreshold").value = data.pricing.thresholdGB;
         $("setShowPrices").checked = data.shop.showPrices !== false;
+        refreshPublishUI();
       }
       function renderDashTable() {
         $("dashCount").textContent = data.games.length;
@@ -984,7 +1005,8 @@
           if (editingId === id) resetGameForm();
           markDirty(); renderAll();
           document.body.removeChild(wrap);
-          toast("اتحذفت اللعبة من نسخة العمل");
+          toast("اتحذفت اللعبة");
+          maybeAutoPublish();
         });
       }
       function updateCoverPreview() {
@@ -993,6 +1015,60 @@
         else img.style.display = "none";
       }
       function exportJson() { return JSON.stringify(data, null, 2); }
+
+      /* ---------- one-tap publish to GitHub Pages ---------- */
+      var GH_TOKEN_KEY = "mohandes-games-gh-token";
+      var publishing = false;
+      function ghToken() { try { return localStorage.getItem(GH_TOKEN_KEY) || ""; } catch (e) { return ""; } }
+      function publishStatus(msg) { var el = $("publishStatus"); if (el) el.textContent = msg; }
+      function refreshPublishUI() {
+        var has = !!ghToken();
+        publishStatus(has
+          ? "مفتاح النشر محفوظ على الجهاز ده — أي حفظ هيتنشر على الموقع لوحده."
+          : "لسه مفيش مفتاح نشر على الجهاز ده — الحفظ هيبقى على جهازك بس لحد ما تحط المفتاح.");
+        var cb = $("clearTokenBtn"); if (cb) cb.style.display = has ? "" : "none";
+      }
+      function b64utf8(s) { return btoa(unescape(encodeURIComponent(s))); }
+      function publishNow(auto) {
+        var token = ghToken();
+        if (!token) {
+          if (!auto) toast("حط مفتاح النشر الأول عشان النشر يبقى تلقائي");
+          refreshPublishUI();
+          return;
+        }
+        if (publishing) return;
+        publishing = true;
+        publishStatus("بينشر على الموقع دلوقتي...");
+        var api = "https://api.github.com/repos/8489mz/mohandes-games/contents/games.json";
+        var headers = { "Authorization": "Bearer " + token, "Accept": "application/vnd.github+json" };
+        fetch(api + "?ref=main", { headers: headers, cache: "no-store" })
+          .then(function (r) { if (!r.ok) throw new Error("get" + r.status); return r.json(); })
+          .then(function (cur) {
+            return fetch(api, {
+              method: "PUT",
+              headers: { "Authorization": headers.Authorization, "Accept": headers.Accept, "Content-Type": "application/json" },
+              body: JSON.stringify({ message: "Dashboard update", content: b64utf8(exportJson()), sha: cur.sha, branch: "main" })
+            });
+          })
+          .then(function (r) { if (!r.ok) throw new Error("put" + r.status); return r.json(); })
+          .then(function () {
+            publishing = false;
+            originalData = clone(data);
+            clearDraft(); clearDirty();
+            publishStatus("اتنشر على الموقع — بيظهر للزباين خلال دقيقة تقريباً.");
+            toast("اتنشر على الموقع على طول");
+          })
+          .catch(function (e) {
+            publishing = false;
+            var m = String((e && e.message) || e);
+            var why = (m.indexOf("401") >= 0 || m.indexOf("403") >= 0)
+              ? "المفتاح غلط أو صلاحيته مش كفاية"
+              : (m.indexOf("409") >= 0 ? "حصل تعارض، دوس «انشر دلوقتي» تاني" : "الاتصال بـ GitHub فشل");
+            publishStatus("النشر ما تمش: " + why + " — تعديلاتك محفوظة على جهازك ومش هتضيع.");
+            toast("النشر ما تمش: " + why);
+          });
+      }
+      function maybeAutoPublish() { if (ghToken()) publishNow(true); }
 
       /* ---------- data loading ---------- */
       function useData(d) {
@@ -1112,7 +1188,8 @@
         data.shop.dashboardPinHash = sha256Hex(nw);
         $("pinCurrent").value = ""; $("pinNew").value = ""; $("pinConfirm").value = "";
         markDirty(); renderAll(); fillSettings();
-        toast("اتغيّر الرقم السرّي في نسخة العمل — نزّل ملف games.json وارفعه عشان يبقى فعّال");
+        if (ghToken()) { toast("اتغيّر الرقم السرّي وبينشر على الموقع..."); publishNow(true); }
+        else toast("اتغيّر الرقم السرّي على جهازك — انشره عشان يبقى فعّال");
       });
 
       function switchTab(dash) {
@@ -1139,7 +1216,8 @@
         data.pricing.rateUnder = ru; data.pricing.rateOver = ro; data.pricing.thresholdGB = th;
         data.shop.showPrices = $("setShowPrices").checked;
         markDirty(); renderAll(); fillSettings();
-        toast("اتحفظت الإعدادات على جهازك — نزّل ملف games.json وارفعه على GitHub عشان تظهر للزباين");
+        if (ghToken()) { toast("اتحفظت الإعدادات وبتنشر على الموقع..."); publishNow(true); }
+        else toast("اتحفظت الإعدادات على جهازك — حط مفتاح النشر مرة واحدة عشان الحفظ ينشر لوحده");
       });
 
       $("fImage").addEventListener("input", updateCoverPreview);
@@ -1188,7 +1266,24 @@
           toast("اتضافت اللعبة في نسخة العمل");
         }
         markDirty(); resetGameForm(); renderAll();
+        maybeAutoPublish();
       });
+
+      $("saveTokenBtn").addEventListener("click", function () {
+        var t = $("ghToken").value.trim();
+        if (!t) { toast("الصق مفتاح النشر الأول"); return; }
+        try { localStorage.setItem(GH_TOKEN_KEY, t); } catch (e) { toast("المتصفح رفض حفظ المفتاح على الجهاز"); return; }
+        $("ghToken").value = "";
+        refreshPublishUI();
+        toast("اتحفظ مفتاح النشر على الجهاز ده");
+        if (dirty) publishNow(false);
+      });
+      $("clearTokenBtn").addEventListener("click", function () {
+        try { localStorage.removeItem(GH_TOKEN_KEY); } catch (e) {}
+        refreshPublishUI();
+        toast("اتمسح مفتاح النشر من الجهاز ده");
+      });
+      $("publishNowBtn").addEventListener("click", function () { publishNow(false); });
 
       $("downloadJsonBtn").addEventListener("click", function () {
         var blob = new Blob([exportJson()], { type: "application/json" });
